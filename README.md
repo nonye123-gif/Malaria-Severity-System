@@ -1,0 +1,2 @@
+# Malaria-Severity-System
+malaria_severity_lstm_with_attention_mechanism_model
