@@ -1,0 +1,2386 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_db0bb92e92473394209487b47c9dbc3f {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_db0bb92e92473394209487b47c9dbc3f" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_db0bb92e92473394209487b47c9dbc3f = L.map(
+                "map_db0bb92e92473394209487b47c9dbc3f",
+                {
+                    center: [4.848143333333334, 6.191036666666667],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 9,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_eefd104bd8575165f97c0b2fb58f5fe1 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_eefd104bd8575165f97c0b2fb58f5fe1.addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+            var circle_marker_9e87ca1fd4946d50aaed7a895e60d9c6 = L.circleMarker(
+                [4.54, 6.4],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_f390e2c5d199c80e79e88fe23070967f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dfb80ef2cbe8295f87456e70770f7839 = $(`<div id="html_dfb80ef2cbe8295f87456e70770f7839" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Nembe<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 64<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 38.3°C         </div>`)[0];
+                popup_f390e2c5d199c80e79e88fe23070967f.setContent(html_dfb80ef2cbe8295f87456e70770f7839);
+            
+        
+
+        circle_marker_9e87ca1fd4946d50aaed7a895e60d9c6.bindPopup(popup_f390e2c5d199c80e79e88fe23070967f)
+        ;
+
+        
+    
+    
+            var circle_marker_0da444440ab6c6e380fd70c256fe1497 = L.circleMarker(
+                [4.54, 6.4],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_d8bb52cab6592000a34b6e2f8d742d0e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8635795a499652130829ef7ceac3ba4e = $(`<div id="html_8635795a499652130829ef7ceac3ba4e" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Nembe<br>         <b>Severity:</b> Low<br>         <b>Age:</b> 11<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 38.9°C         </div>`)[0];
+                popup_d8bb52cab6592000a34b6e2f8d742d0e.setContent(html_8635795a499652130829ef7ceac3ba4e);
+            
+        
+
+        circle_marker_0da444440ab6c6e380fd70c256fe1497.bindPopup(popup_d8bb52cab6592000a34b6e2f8d742d0e)
+        ;
+
+        
+    
+    
+            var circle_marker_d9a7184d89289cc582e67649d8acfcc0 = L.circleMarker(
+                [5.04, 5.73],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_8d04371966b029b33730dfe1614d45f1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_367137c5f56750ef958d9cefac2e08eb = $(`<div id="html_367137c5f56750ef958d9cefac2e08eb" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Ekeremor<br>         <b>Severity:</b> Moderate<br>         <b>Age:</b> 24<br>         <b>Gender:</b> M<br>         <b>Temp:</b> 39.5°C         </div>`)[0];
+                popup_8d04371966b029b33730dfe1614d45f1.setContent(html_367137c5f56750ef958d9cefac2e08eb);
+            
+        
+
+        circle_marker_d9a7184d89289cc582e67649d8acfcc0.bindPopup(popup_8d04371966b029b33730dfe1614d45f1)
+        ;
+
+        
+    
+    
+            var circle_marker_8b9389e8de8849b63044503e46abd3d1 = L.circleMarker(
+                [5.08, 6.31],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_8c41a437ce464b1fe2f18e90f5499661 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7f00580adb8d94099fc9d4bb10d57222 = $(`<div id="html_7f00580adb8d94099fc9d4bb10d57222" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Kolokuma/Opokuma<br>         <b>Severity:</b> Low<br>         <b>Age:</b> 5<br>         <b>Gender:</b> M<br>         <b>Temp:</b> 38.4°C         </div>`)[0];
+                popup_8c41a437ce464b1fe2f18e90f5499661.setContent(html_7f00580adb8d94099fc9d4bb10d57222);
+            
+        
+
+        circle_marker_8b9389e8de8849b63044503e46abd3d1.bindPopup(popup_8c41a437ce464b1fe2f18e90f5499661)
+        ;
+
+        
+    
+    
+            var circle_marker_c603ea0c11e49611ff4f46cb58d0a5af = L.circleMarker(
+                [4.8, 6.08],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_74c125f429b90df330110e918f5fc284 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b4cc236dc0ad2e3fd1bb49fabfaae138 = $(`<div id="html_b4cc236dc0ad2e3fd1bb49fabfaae138" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Southern Ijaw<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 2<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 39.3°C         </div>`)[0];
+                popup_74c125f429b90df330110e918f5fc284.setContent(html_b4cc236dc0ad2e3fd1bb49fabfaae138);
+            
+        
+
+        circle_marker_c603ea0c11e49611ff4f46cb58d0a5af.bindPopup(popup_74c125f429b90df330110e918f5fc284)
+        ;
+
+        
+    
+    
+            var circle_marker_1b22683ed6a962c7d75d5b6c5e90b468 = L.circleMarker(
+                [4.99, 6.28],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_cc27ffaa4ce06f66bc43b110d9c761d8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6b8097072124b403a64018c6897fe0b9 = $(`<div id="html_6b8097072124b403a64018c6897fe0b9" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Ogbia<br>         <b>Severity:</b> Low<br>         <b>Age:</b> 32<br>         <b>Gender:</b> M<br>         <b>Temp:</b> 38.0°C         </div>`)[0];
+                popup_cc27ffaa4ce06f66bc43b110d9c761d8.setContent(html_6b8097072124b403a64018c6897fe0b9);
+            
+        
+
+        circle_marker_1b22683ed6a962c7d75d5b6c5e90b468.bindPopup(popup_cc27ffaa4ce06f66bc43b110d9c761d8)
+        ;
+
+        
+    
+    
+            var circle_marker_4199bbc03e655d6c5201df58064681d2 = L.circleMarker(
+                [4.99, 6.28],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_3f246451c58c9468c2a1e890aedae3e4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3e6829dbac19eaeae53c3a5943718f08 = $(`<div id="html_3e6829dbac19eaeae53c3a5943718f08" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Ogbia<br>         <b>Severity:</b> Moderate<br>         <b>Age:</b> 42<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 39.1°C         </div>`)[0];
+                popup_3f246451c58c9468c2a1e890aedae3e4.setContent(html_3e6829dbac19eaeae53c3a5943718f08);
+            
+        
+
+        circle_marker_4199bbc03e655d6c5201df58064681d2.bindPopup(popup_3f246451c58c9468c2a1e890aedae3e4)
+        ;
+
+        
+    
+    
+            var circle_marker_f9e79f378bf3b3b5e86552898db974b0 = L.circleMarker(
+                [4.54, 6.4],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_42c0568a166a1ef3bceaa7aeb954fbc3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_92c597ebbf244a7e9c25bd13fc3ef8c3 = $(`<div id="html_92c597ebbf244a7e9c25bd13fc3ef8c3" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Nembe<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 14<br>         <b>Gender:</b> M<br>         <b>Temp:</b> 40.5°C         </div>`)[0];
+                popup_42c0568a166a1ef3bceaa7aeb954fbc3.setContent(html_92c597ebbf244a7e9c25bd13fc3ef8c3);
+            
+        
+
+        circle_marker_f9e79f378bf3b3b5e86552898db974b0.bindPopup(popup_42c0568a166a1ef3bceaa7aeb954fbc3)
+        ;
+
+        
+    
+    
+            var circle_marker_6eb35f45ca51d8173e4ae82bcf4a0ee1 = L.circleMarker(
+                [4.32, 6.24],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_925ed666eefa5f3c86f4b7daf86142c4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5489426937e27c4b548c2245316507ce = $(`<div id="html_5489426937e27c4b548c2245316507ce" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Brass<br>         <b>Severity:</b> Low<br>         <b>Age:</b> 13<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 39.0°C         </div>`)[0];
+                popup_925ed666eefa5f3c86f4b7daf86142c4.setContent(html_5489426937e27c4b548c2245316507ce);
+            
+        
+
+        circle_marker_6eb35f45ca51d8173e4ae82bcf4a0ee1.bindPopup(popup_925ed666eefa5f3c86f4b7daf86142c4)
+        ;
+
+        
+    
+    
+            var circle_marker_d398416ceefbfa1385d5e8a06eeb0ccd = L.circleMarker(
+                [5.08, 6.31],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_3a4b1388d96d969d2e929806f13f04ec = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_11befdfc3a21cc0cfb83309fb3644e19 = $(`<div id="html_11befdfc3a21cc0cfb83309fb3644e19" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Kolokuma/Opokuma<br>         <b>Severity:</b> Low<br>         <b>Age:</b> 31<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 38.5°C         </div>`)[0];
+                popup_3a4b1388d96d969d2e929806f13f04ec.setContent(html_11befdfc3a21cc0cfb83309fb3644e19);
+            
+        
+
+        circle_marker_d398416ceefbfa1385d5e8a06eeb0ccd.bindPopup(popup_3a4b1388d96d969d2e929806f13f04ec)
+        ;
+
+        
+    
+    
+            var circle_marker_aa76f2e369989bae67873d48d81b5fc8 = L.circleMarker(
+                [4.99, 6.28],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_ed7ab47d88bf2d464dae4e23cdba3e9e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e84e46aaa88fb9f2bd45856e50b916f6 = $(`<div id="html_e84e46aaa88fb9f2bd45856e50b916f6" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Ogbia<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 42<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 40.1°C         </div>`)[0];
+                popup_ed7ab47d88bf2d464dae4e23cdba3e9e.setContent(html_e84e46aaa88fb9f2bd45856e50b916f6);
+            
+        
+
+        circle_marker_aa76f2e369989bae67873d48d81b5fc8.bindPopup(popup_ed7ab47d88bf2d464dae4e23cdba3e9e)
+        ;
+
+        
+    
+    
+            var circle_marker_0fa370cf39d5087cb72f2ba707a4b169 = L.circleMarker(
+                [5.08, 6.31],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_e8e07c0927b00dc1ff809454d0032d26 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b0e171fdbc806b06d7314cbcbc07f87f = $(`<div id="html_b0e171fdbc806b06d7314cbcbc07f87f" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Kolokuma/Opokuma<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 70<br>         <b>Gender:</b> M<br>         <b>Temp:</b> 39.1°C         </div>`)[0];
+                popup_e8e07c0927b00dc1ff809454d0032d26.setContent(html_b0e171fdbc806b06d7314cbcbc07f87f);
+            
+        
+
+        circle_marker_0fa370cf39d5087cb72f2ba707a4b169.bindPopup(popup_e8e07c0927b00dc1ff809454d0032d26)
+        ;
+
+        
+    
+    
+            var circle_marker_9ecfe618ca723f088a2d598f826cc7ef = L.circleMarker(
+                [5.04, 5.73],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_13e4bcccb4c4a4b8b9024b9dd51e2350 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_36e37d3fe7d1a1b310c6b0b5a4baf9d6 = $(`<div id="html_36e37d3fe7d1a1b310c6b0b5a4baf9d6" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Ekeremor<br>         <b>Severity:</b> Moderate<br>         <b>Age:</b> 46<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 39.2°C         </div>`)[0];
+                popup_13e4bcccb4c4a4b8b9024b9dd51e2350.setContent(html_36e37d3fe7d1a1b310c6b0b5a4baf9d6);
+            
+        
+
+        circle_marker_9ecfe618ca723f088a2d598f826cc7ef.bindPopup(popup_13e4bcccb4c4a4b8b9024b9dd51e2350)
+        ;
+
+        
+    
+    
+            var circle_marker_1f30440824af9adbf731ec0078d1347b = L.circleMarker(
+                [5.08, 6.31],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_ae04312622e2048f89c64ec950fc4d93 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e37915bda4c5f94bbc1694f064bf880c = $(`<div id="html_e37915bda4c5f94bbc1694f064bf880c" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Kolokuma/Opokuma<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 24<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 40.2°C         </div>`)[0];
+                popup_ae04312622e2048f89c64ec950fc4d93.setContent(html_e37915bda4c5f94bbc1694f064bf880c);
+            
+        
+
+        circle_marker_1f30440824af9adbf731ec0078d1347b.bindPopup(popup_ae04312622e2048f89c64ec950fc4d93)
+        ;
+
+        
+    
+    
+            var circle_marker_7b0de2081a1fdefb99ed5911fce31003 = L.circleMarker(
+                [4.8, 6.08],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_9eea7c5d9cddce980dd5e4998abdc30c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bf9b0fd83834453601acbc5b7878196c = $(`<div id="html_bf9b0fd83834453601acbc5b7878196c" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Southern Ijaw<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 57<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 40.2°C         </div>`)[0];
+                popup_9eea7c5d9cddce980dd5e4998abdc30c.setContent(html_bf9b0fd83834453601acbc5b7878196c);
+            
+        
+
+        circle_marker_7b0de2081a1fdefb99ed5911fce31003.bindPopup(popup_9eea7c5d9cddce980dd5e4998abdc30c)
+        ;
+
+        
+    
+    
+            var circle_marker_c7cc8d90ac560706cc5c53541904d678 = L.circleMarker(
+                [5.04, 5.73],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_8d72550f6fc61eac7fbbd1e7e1180770 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_46c61f1cdfc25a5893f5f00310b222ca = $(`<div id="html_46c61f1cdfc25a5893f5f00310b222ca" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Ekeremor<br>         <b>Severity:</b> Low<br>         <b>Age:</b> 43<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 38.4°C         </div>`)[0];
+                popup_8d72550f6fc61eac7fbbd1e7e1180770.setContent(html_46c61f1cdfc25a5893f5f00310b222ca);
+            
+        
+
+        circle_marker_c7cc8d90ac560706cc5c53541904d678.bindPopup(popup_8d72550f6fc61eac7fbbd1e7e1180770)
+        ;
+
+        
+    
+    
+            var circle_marker_fc70ec0ecd319b354c7155dff64b86aa = L.circleMarker(
+                [5.04, 5.73],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_cb652ef8e41b99a5826a0b8dc37842c4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0d8b22348a44e472aaff0798b7d4d8fa = $(`<div id="html_0d8b22348a44e472aaff0798b7d4d8fa" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Ekeremor<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 2<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 39.9°C         </div>`)[0];
+                popup_cb652ef8e41b99a5826a0b8dc37842c4.setContent(html_0d8b22348a44e472aaff0798b7d4d8fa);
+            
+        
+
+        circle_marker_fc70ec0ecd319b354c7155dff64b86aa.bindPopup(popup_cb652ef8e41b99a5826a0b8dc37842c4)
+        ;
+
+        
+    
+    
+            var circle_marker_79414086e4a0a1512e76de79d0883cbb = L.circleMarker(
+                [5.08, 6.31],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_5efc67bc52ede8aef27e22239c6f5d68 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_871aed647cd546b05c8387de80b09ef6 = $(`<div id="html_871aed647cd546b05c8387de80b09ef6" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Kolokuma/Opokuma<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 2<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 38.5°C         </div>`)[0];
+                popup_5efc67bc52ede8aef27e22239c6f5d68.setContent(html_871aed647cd546b05c8387de80b09ef6);
+            
+        
+
+        circle_marker_79414086e4a0a1512e76de79d0883cbb.bindPopup(popup_5efc67bc52ede8aef27e22239c6f5d68)
+        ;
+
+        
+    
+    
+            var circle_marker_37506c9604e1c5193602f1cdfb4ff411 = L.circleMarker(
+                [5.16, 6.19],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_943a29a0230a045b20bbe645257e5d41 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_29476855e203bada5819e2b4af0e110d = $(`<div id="html_29476855e203bada5819e2b4af0e110d" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Sagbama<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 4<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 40.7°C         </div>`)[0];
+                popup_943a29a0230a045b20bbe645257e5d41.setContent(html_29476855e203bada5819e2b4af0e110d);
+            
+        
+
+        circle_marker_37506c9604e1c5193602f1cdfb4ff411.bindPopup(popup_943a29a0230a045b20bbe645257e5d41)
+        ;
+
+        
+    
+    
+            var circle_marker_5c9af81e02de9ee80562bd95ea936bfd = L.circleMarker(
+                [4.54, 6.4],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_09961b9de537b586dd06cb9747e0da90 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4a495fcaaa66322ce35c42757c4f8cd5 = $(`<div id="html_4a495fcaaa66322ce35c42757c4f8cd5" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Nembe<br>         <b>Severity:</b> Low<br>         <b>Age:</b> 7<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 38.6°C         </div>`)[0];
+                popup_09961b9de537b586dd06cb9747e0da90.setContent(html_4a495fcaaa66322ce35c42757c4f8cd5);
+            
+        
+
+        circle_marker_5c9af81e02de9ee80562bd95ea936bfd.bindPopup(popup_09961b9de537b586dd06cb9747e0da90)
+        ;
+
+        
+    
+    
+            var circle_marker_045d29c64c25e248f4d12232864ad925 = L.circleMarker(
+                [5.16, 6.19],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_fe4d2a3addbb41f3cb54eb4b11e812e1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_735f1f5c8e402f1872df98f1f4921c11 = $(`<div id="html_735f1f5c8e402f1872df98f1f4921c11" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Sagbama<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 46<br>         <b>Gender:</b> M<br>         <b>Temp:</b> 40.4°C         </div>`)[0];
+                popup_fe4d2a3addbb41f3cb54eb4b11e812e1.setContent(html_735f1f5c8e402f1872df98f1f4921c11);
+            
+        
+
+        circle_marker_045d29c64c25e248f4d12232864ad925.bindPopup(popup_fe4d2a3addbb41f3cb54eb4b11e812e1)
+        ;
+
+        
+    
+    
+            var circle_marker_0ae57e6202b785e7ea8eae0ac560be39 = L.circleMarker(
+                [4.54, 6.4],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_c6e68e69da7fdee1e1e45cefb6696708 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b1372485d35a0d3b6c4aec2fde2eaa84 = $(`<div id="html_b1372485d35a0d3b6c4aec2fde2eaa84" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Nembe<br>         <b>Severity:</b> Low<br>         <b>Age:</b> 5<br>         <b>Gender:</b> M<br>         <b>Temp:</b> 38.7°C         </div>`)[0];
+                popup_c6e68e69da7fdee1e1e45cefb6696708.setContent(html_b1372485d35a0d3b6c4aec2fde2eaa84);
+            
+        
+
+        circle_marker_0ae57e6202b785e7ea8eae0ac560be39.bindPopup(popup_c6e68e69da7fdee1e1e45cefb6696708)
+        ;
+
+        
+    
+    
+            var circle_marker_e437ea363612cb0a22ce21838d1f435e = L.circleMarker(
+                [4.92, 6.26],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_1c7d1914b2bf4505ef934715ee4adede = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a949e88de8b826d86ee8a8b732003c36 = $(`<div id="html_a949e88de8b826d86ee8a8b732003c36" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Yenagoa<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 77<br>         <b>Gender:</b> M<br>         <b>Temp:</b> 39.8°C         </div>`)[0];
+                popup_1c7d1914b2bf4505ef934715ee4adede.setContent(html_a949e88de8b826d86ee8a8b732003c36);
+            
+        
+
+        circle_marker_e437ea363612cb0a22ce21838d1f435e.bindPopup(popup_1c7d1914b2bf4505ef934715ee4adede)
+        ;
+
+        
+    
+    
+            var circle_marker_155fe71f7a16505e102f6029a098768c = L.circleMarker(
+                [4.99, 6.28],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_ac1d0cb353c05b88e7c26c7812f95c20 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ba0fe96fa18e4fa45f329111074af767 = $(`<div id="html_ba0fe96fa18e4fa45f329111074af767" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Ogbia<br>         <b>Severity:</b> Moderate<br>         <b>Age:</b> 46<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 39.5°C         </div>`)[0];
+                popup_ac1d0cb353c05b88e7c26c7812f95c20.setContent(html_ba0fe96fa18e4fa45f329111074af767);
+            
+        
+
+        circle_marker_155fe71f7a16505e102f6029a098768c.bindPopup(popup_ac1d0cb353c05b88e7c26c7812f95c20)
+        ;
+
+        
+    
+    
+            var circle_marker_f8511db7a190a1b8ed9fd937a8500bec = L.circleMarker(
+                [4.54, 6.4],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_abca1413ced65626188b6dccf3b3407b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_16c8107b432fb52704de7895f29a8d1a = $(`<div id="html_16c8107b432fb52704de7895f29a8d1a" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Nembe<br>         <b>Severity:</b> Moderate<br>         <b>Age:</b> 11<br>         <b>Gender:</b> M<br>         <b>Temp:</b> 39.6°C         </div>`)[0];
+                popup_abca1413ced65626188b6dccf3b3407b.setContent(html_16c8107b432fb52704de7895f29a8d1a);
+            
+        
+
+        circle_marker_f8511db7a190a1b8ed9fd937a8500bec.bindPopup(popup_abca1413ced65626188b6dccf3b3407b)
+        ;
+
+        
+    
+    
+            var circle_marker_39405ef2081c76d2c1734c75cb37a268 = L.circleMarker(
+                [5.08, 6.31],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_5539a303d2e6daed4b4a7fded9a29554 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c888911796f8e7a9d51f2e8586ca143f = $(`<div id="html_c888911796f8e7a9d51f2e8586ca143f" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Kolokuma/Opokuma<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 63<br>         <b>Gender:</b> M<br>         <b>Temp:</b> 39.5°C         </div>`)[0];
+                popup_5539a303d2e6daed4b4a7fded9a29554.setContent(html_c888911796f8e7a9d51f2e8586ca143f);
+            
+        
+
+        circle_marker_39405ef2081c76d2c1734c75cb37a268.bindPopup(popup_5539a303d2e6daed4b4a7fded9a29554)
+        ;
+
+        
+    
+    
+            var circle_marker_0dfb7287086966a97b3cf9aea664c0e5 = L.circleMarker(
+                [4.54, 6.4],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_6efeafbcd3ef83ef6f4fead6fe7b72ff = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_79970bbb9f789a604f44a5fa9970d164 = $(`<div id="html_79970bbb9f789a604f44a5fa9970d164" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Nembe<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 3<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 40.4°C         </div>`)[0];
+                popup_6efeafbcd3ef83ef6f4fead6fe7b72ff.setContent(html_79970bbb9f789a604f44a5fa9970d164);
+            
+        
+
+        circle_marker_0dfb7287086966a97b3cf9aea664c0e5.bindPopup(popup_6efeafbcd3ef83ef6f4fead6fe7b72ff)
+        ;
+
+        
+    
+    
+            var circle_marker_c8d4bb294b93bdb16bd388cad1472d6d = L.circleMarker(
+                [4.32, 6.24],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_a6e4e00f36b3ff9492d143da9f4f3a47 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7ea3d7950ff2bccc4f68811eb7291875 = $(`<div id="html_7ea3d7950ff2bccc4f68811eb7291875" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Brass<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 65<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 40.4°C         </div>`)[0];
+                popup_a6e4e00f36b3ff9492d143da9f4f3a47.setContent(html_7ea3d7950ff2bccc4f68811eb7291875);
+            
+        
+
+        circle_marker_c8d4bb294b93bdb16bd388cad1472d6d.bindPopup(popup_a6e4e00f36b3ff9492d143da9f4f3a47)
+        ;
+
+        
+    
+    
+            var circle_marker_c37a52450d4697dc66e7f8ba4ea0f852 = L.circleMarker(
+                [5.16, 6.19],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_255748cd1de82ef1ee2bb5aafcad2df6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2c51934eeeb8cdc50029b62b309baa63 = $(`<div id="html_2c51934eeeb8cdc50029b62b309baa63" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Sagbama<br>         <b>Severity:</b> Moderate<br>         <b>Age:</b> 47<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 39.4°C         </div>`)[0];
+                popup_255748cd1de82ef1ee2bb5aafcad2df6.setContent(html_2c51934eeeb8cdc50029b62b309baa63);
+            
+        
+
+        circle_marker_c37a52450d4697dc66e7f8ba4ea0f852.bindPopup(popup_255748cd1de82ef1ee2bb5aafcad2df6)
+        ;
+
+        
+    
+    
+            var circle_marker_e29e0d04ee8848f164c72b3bb86cadac = L.circleMarker(
+                [5.08, 6.31],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_6ae3f0179b3247aa3717682b5e93a17e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8261d268d283d866c11a46e4b30f8edc = $(`<div id="html_8261d268d283d866c11a46e4b30f8edc" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Kolokuma/Opokuma<br>         <b>Severity:</b> Moderate<br>         <b>Age:</b> 51<br>         <b>Gender:</b> M<br>         <b>Temp:</b> 39.1°C         </div>`)[0];
+                popup_6ae3f0179b3247aa3717682b5e93a17e.setContent(html_8261d268d283d866c11a46e4b30f8edc);
+            
+        
+
+        circle_marker_e29e0d04ee8848f164c72b3bb86cadac.bindPopup(popup_6ae3f0179b3247aa3717682b5e93a17e)
+        ;
+
+        
+    
+    
+            var circle_marker_66830a3daf8fe854a6b48ceb3f9b397b = L.circleMarker(
+                [5.08, 6.31],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_c191abf928665c611e6235e3affb0d7e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ab24245d99b79902b0d6ab86b045e24f = $(`<div id="html_ab24245d99b79902b0d6ab86b045e24f" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Kolokuma/Opokuma<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 78<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 39.7°C         </div>`)[0];
+                popup_c191abf928665c611e6235e3affb0d7e.setContent(html_ab24245d99b79902b0d6ab86b045e24f);
+            
+        
+
+        circle_marker_66830a3daf8fe854a6b48ceb3f9b397b.bindPopup(popup_c191abf928665c611e6235e3affb0d7e)
+        ;
+
+        
+    
+    
+            var circle_marker_365beea7668a7217fd9ece9ff51615cf = L.circleMarker(
+                [4.32, 6.24],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_3b3606ea44991dfb6f005e025bd8c003 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_71c0420e40a77adc3e9bc03895ee3c0d = $(`<div id="html_71c0420e40a77adc3e9bc03895ee3c0d" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Brass<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 0<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 40.6°C         </div>`)[0];
+                popup_3b3606ea44991dfb6f005e025bd8c003.setContent(html_71c0420e40a77adc3e9bc03895ee3c0d);
+            
+        
+
+        circle_marker_365beea7668a7217fd9ece9ff51615cf.bindPopup(popup_3b3606ea44991dfb6f005e025bd8c003)
+        ;
+
+        
+    
+    
+            var circle_marker_32091f801e5060f4fbb35055b18f795b = L.circleMarker(
+                [4.54, 6.4],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_f4a3c26e411a05575dcef5bb8675bd9e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ec29fc4677dcc3ad5682fef9c01c5902 = $(`<div id="html_ec29fc4677dcc3ad5682fef9c01c5902" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Nembe<br>         <b>Severity:</b> Moderate<br>         <b>Age:</b> 51<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 39.7°C         </div>`)[0];
+                popup_f4a3c26e411a05575dcef5bb8675bd9e.setContent(html_ec29fc4677dcc3ad5682fef9c01c5902);
+            
+        
+
+        circle_marker_32091f801e5060f4fbb35055b18f795b.bindPopup(popup_f4a3c26e411a05575dcef5bb8675bd9e)
+        ;
+
+        
+    
+    
+            var circle_marker_2e5d73b3d40c02d09740c6d96821daa7 = L.circleMarker(
+                [4.99, 6.28],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_2af8c87ceaba18d6ff30009e69172c10 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9639cbe6ecc158077a8c581538bb505a = $(`<div id="html_9639cbe6ecc158077a8c581538bb505a" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Ogbia<br>         <b>Severity:</b> Low<br>         <b>Age:</b> 14<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 38.3°C         </div>`)[0];
+                popup_2af8c87ceaba18d6ff30009e69172c10.setContent(html_9639cbe6ecc158077a8c581538bb505a);
+            
+        
+
+        circle_marker_2e5d73b3d40c02d09740c6d96821daa7.bindPopup(popup_2af8c87ceaba18d6ff30009e69172c10)
+        ;
+
+        
+    
+    
+            var circle_marker_080ea8ec10108251b1438ea370103fe5 = L.circleMarker(
+                [4.54, 6.4],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_cb14823e99619a29171bebcaef7902ab = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9153aea44558a6bd9e00a89bb589c916 = $(`<div id="html_9153aea44558a6bd9e00a89bb589c916" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Nembe<br>         <b>Severity:</b> Moderate<br>         <b>Age:</b> 12<br>         <b>Gender:</b> M<br>         <b>Temp:</b> 39.0°C         </div>`)[0];
+                popup_cb14823e99619a29171bebcaef7902ab.setContent(html_9153aea44558a6bd9e00a89bb589c916);
+            
+        
+
+        circle_marker_080ea8ec10108251b1438ea370103fe5.bindPopup(popup_cb14823e99619a29171bebcaef7902ab)
+        ;
+
+        
+    
+    
+            var circle_marker_b61eafa0e114ac911a080531112a340d = L.circleMarker(
+                [5.16, 6.19],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_6f89e48262115fc6790f28ac382a3224 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_aa44d0306296c2aac6a8fe8b5d40be0b = $(`<div id="html_aa44d0306296c2aac6a8fe8b5d40be0b" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Sagbama<br>         <b>Severity:</b> Low<br>         <b>Age:</b> 21<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 38.0°C         </div>`)[0];
+                popup_6f89e48262115fc6790f28ac382a3224.setContent(html_aa44d0306296c2aac6a8fe8b5d40be0b);
+            
+        
+
+        circle_marker_b61eafa0e114ac911a080531112a340d.bindPopup(popup_6f89e48262115fc6790f28ac382a3224)
+        ;
+
+        
+    
+    
+            var circle_marker_84fe89171ef5364c1214ab321799c618 = L.circleMarker(
+                [4.99, 6.28],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_8a544d0f65a8df51617fce3249a96efa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6fb77ad9177adb2fb8652d3b3a137fa8 = $(`<div id="html_6fb77ad9177adb2fb8652d3b3a137fa8" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Ogbia<br>         <b>Severity:</b> Moderate<br>         <b>Age:</b> 60<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 39.8°C         </div>`)[0];
+                popup_8a544d0f65a8df51617fce3249a96efa.setContent(html_6fb77ad9177adb2fb8652d3b3a137fa8);
+            
+        
+
+        circle_marker_84fe89171ef5364c1214ab321799c618.bindPopup(popup_8a544d0f65a8df51617fce3249a96efa)
+        ;
+
+        
+    
+    
+            var circle_marker_7ca8fff46f87bfb6557562466b4238bc = L.circleMarker(
+                [5.04, 5.73],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_303d4399190a78302bb5fb441359911c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1b8d2b15172c9d0df539166110a2c4b5 = $(`<div id="html_1b8d2b15172c9d0df539166110a2c4b5" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Ekeremor<br>         <b>Severity:</b> Low<br>         <b>Age:</b> 10<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 38.4°C         </div>`)[0];
+                popup_303d4399190a78302bb5fb441359911c.setContent(html_1b8d2b15172c9d0df539166110a2c4b5);
+            
+        
+
+        circle_marker_7ca8fff46f87bfb6557562466b4238bc.bindPopup(popup_303d4399190a78302bb5fb441359911c)
+        ;
+
+        
+    
+    
+            var circle_marker_76ef32ba08a25e4e15cbb3424e490e0a = L.circleMarker(
+                [4.99, 6.28],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_7c55c18878db0e70922b0ed264e95456 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4de2bc2be9d2dc57cb9af319632d3f4c = $(`<div id="html_4de2bc2be9d2dc57cb9af319632d3f4c" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Ogbia<br>         <b>Severity:</b> Moderate<br>         <b>Age:</b> 5<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 39.9°C         </div>`)[0];
+                popup_7c55c18878db0e70922b0ed264e95456.setContent(html_4de2bc2be9d2dc57cb9af319632d3f4c);
+            
+        
+
+        circle_marker_76ef32ba08a25e4e15cbb3424e490e0a.bindPopup(popup_7c55c18878db0e70922b0ed264e95456)
+        ;
+
+        
+    
+    
+            var circle_marker_287cf08bef143df3d0f72c0208e30349 = L.circleMarker(
+                [5.16, 6.19],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_07a2aca313d5382cc586d4699fe3c376 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f7f68391cda1b150de94683718305f94 = $(`<div id="html_f7f68391cda1b150de94683718305f94" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Sagbama<br>         <b>Severity:</b> Moderate<br>         <b>Age:</b> 21<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 39.8°C         </div>`)[0];
+                popup_07a2aca313d5382cc586d4699fe3c376.setContent(html_f7f68391cda1b150de94683718305f94);
+            
+        
+
+        circle_marker_287cf08bef143df3d0f72c0208e30349.bindPopup(popup_07a2aca313d5382cc586d4699fe3c376)
+        ;
+
+        
+    
+    
+            var circle_marker_96d4cf9b012bf2b3b61d7bbf14b3c2a3 = L.circleMarker(
+                [5.08, 6.31],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_7561b9c457f88e46d8e3c970f1b8dfcf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_88c46b0a492178210404a4eed606a1d9 = $(`<div id="html_88c46b0a492178210404a4eed606a1d9" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Kolokuma/Opokuma<br>         <b>Severity:</b> Low<br>         <b>Age:</b> 24<br>         <b>Gender:</b> M<br>         <b>Temp:</b> 38.2°C         </div>`)[0];
+                popup_7561b9c457f88e46d8e3c970f1b8dfcf.setContent(html_88c46b0a492178210404a4eed606a1d9);
+            
+        
+
+        circle_marker_96d4cf9b012bf2b3b61d7bbf14b3c2a3.bindPopup(popup_7561b9c457f88e46d8e3c970f1b8dfcf)
+        ;
+
+        
+    
+    
+            var circle_marker_6abaf3164ab0ed033a0980c3115604ea = L.circleMarker(
+                [5.08, 6.31],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_c3aa305ab6ff5b484a7f76b4ab19b527 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cf9f40e5e4acbca026d46c9ee20e13f2 = $(`<div id="html_cf9f40e5e4acbca026d46c9ee20e13f2" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Kolokuma/Opokuma<br>         <b>Severity:</b> Moderate<br>         <b>Age:</b> 7<br>         <b>Gender:</b> M<br>         <b>Temp:</b> 39.8°C         </div>`)[0];
+                popup_c3aa305ab6ff5b484a7f76b4ab19b527.setContent(html_cf9f40e5e4acbca026d46c9ee20e13f2);
+            
+        
+
+        circle_marker_6abaf3164ab0ed033a0980c3115604ea.bindPopup(popup_c3aa305ab6ff5b484a7f76b4ab19b527)
+        ;
+
+        
+    
+    
+            var circle_marker_aa7d0273858b5afb54a65e47331b60b5 = L.circleMarker(
+                [4.8, 6.08],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_e8422c32c4376c19539b8e90b9b5e696 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_47367edb57c4d87fc82f9fb0c35968ab = $(`<div id="html_47367edb57c4d87fc82f9fb0c35968ab" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Southern Ijaw<br>         <b>Severity:</b> Low<br>         <b>Age:</b> 57<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 39.0°C         </div>`)[0];
+                popup_e8422c32c4376c19539b8e90b9b5e696.setContent(html_47367edb57c4d87fc82f9fb0c35968ab);
+            
+        
+
+        circle_marker_aa7d0273858b5afb54a65e47331b60b5.bindPopup(popup_e8422c32c4376c19539b8e90b9b5e696)
+        ;
+
+        
+    
+    
+            var circle_marker_0ac854f4728c6c08c5aeb533d102de90 = L.circleMarker(
+                [4.92, 6.26],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_9dcb1138e38fbe2b2837f0805bd1c6f7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_61061ef967261d087dbf239d9ea2e3af = $(`<div id="html_61061ef967261d087dbf239d9ea2e3af" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Yenagoa<br>         <b>Severity:</b> Low<br>         <b>Age:</b> 55<br>         <b>Gender:</b> M<br>         <b>Temp:</b> 38.5°C         </div>`)[0];
+                popup_9dcb1138e38fbe2b2837f0805bd1c6f7.setContent(html_61061ef967261d087dbf239d9ea2e3af);
+            
+        
+
+        circle_marker_0ac854f4728c6c08c5aeb533d102de90.bindPopup(popup_9dcb1138e38fbe2b2837f0805bd1c6f7)
+        ;
+
+        
+    
+    
+            var circle_marker_269d1068b6a8a0d21d70ce7cf95ec79e = L.circleMarker(
+                [4.54, 6.4],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_2282e12048368504c0d5aa78da867031 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d6faedb0674f160a6ff14990d1e99016 = $(`<div id="html_d6faedb0674f160a6ff14990d1e99016" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Nembe<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 79<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 40.1°C         </div>`)[0];
+                popup_2282e12048368504c0d5aa78da867031.setContent(html_d6faedb0674f160a6ff14990d1e99016);
+            
+        
+
+        circle_marker_269d1068b6a8a0d21d70ce7cf95ec79e.bindPopup(popup_2282e12048368504c0d5aa78da867031)
+        ;
+
+        
+    
+    
+            var circle_marker_f25c0ca004a5b746f70f907731abd769 = L.circleMarker(
+                [4.32, 6.24],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_e85f66de4eeb7d4c9a2ec36a6c926c4d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e9a8ff7ec828f950f36c86bfed4c997f = $(`<div id="html_e9a8ff7ec828f950f36c86bfed4c997f" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Brass<br>         <b>Severity:</b> Low<br>         <b>Age:</b> 36<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 38.8°C         </div>`)[0];
+                popup_e85f66de4eeb7d4c9a2ec36a6c926c4d.setContent(html_e9a8ff7ec828f950f36c86bfed4c997f);
+            
+        
+
+        circle_marker_f25c0ca004a5b746f70f907731abd769.bindPopup(popup_e85f66de4eeb7d4c9a2ec36a6c926c4d)
+        ;
+
+        
+    
+    
+            var circle_marker_3d6546edc415e74777a303c850ed97b9 = L.circleMarker(
+                [5.04, 5.73],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_f11fc822f1a1e806d665fc68cb893c20 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b208b56a8a109870a2c8dfb07919d602 = $(`<div id="html_b208b56a8a109870a2c8dfb07919d602" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Ekeremor<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 80<br>         <b>Gender:</b> M<br>         <b>Temp:</b> 38.9°C         </div>`)[0];
+                popup_f11fc822f1a1e806d665fc68cb893c20.setContent(html_b208b56a8a109870a2c8dfb07919d602);
+            
+        
+
+        circle_marker_3d6546edc415e74777a303c850ed97b9.bindPopup(popup_f11fc822f1a1e806d665fc68cb893c20)
+        ;
+
+        
+    
+    
+            var circle_marker_7955d7348d50e2dcff79856331bb90ad = L.circleMarker(
+                [4.32, 6.24],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_f53719119891dfc1fb6dd164d32a03a3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_25a9dc735a401d12891e8303b024ccc6 = $(`<div id="html_25a9dc735a401d12891e8303b024ccc6" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Brass<br>         <b>Severity:</b> Moderate<br>         <b>Age:</b> 43<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 39.1°C         </div>`)[0];
+                popup_f53719119891dfc1fb6dd164d32a03a3.setContent(html_25a9dc735a401d12891e8303b024ccc6);
+            
+        
+
+        circle_marker_7955d7348d50e2dcff79856331bb90ad.bindPopup(popup_f53719119891dfc1fb6dd164d32a03a3)
+        ;
+
+        
+    
+    
+            var circle_marker_d3f5b7dac952f7ff9a5643caf7215cd9 = L.circleMarker(
+                [4.8, 6.08],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_4afaddf267d0991e7a26206f2c41fd51 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b9438dd75cf9a7cc3eb359a36a4201e2 = $(`<div id="html_b9438dd75cf9a7cc3eb359a36a4201e2" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Southern Ijaw<br>         <b>Severity:</b> Low<br>         <b>Age:</b> 11<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 38.0°C         </div>`)[0];
+                popup_4afaddf267d0991e7a26206f2c41fd51.setContent(html_b9438dd75cf9a7cc3eb359a36a4201e2);
+            
+        
+
+        circle_marker_d3f5b7dac952f7ff9a5643caf7215cd9.bindPopup(popup_4afaddf267d0991e7a26206f2c41fd51)
+        ;
+
+        
+    
+    
+            var circle_marker_0c526ea937d751bd271432e378b68d61 = L.circleMarker(
+                [5.08, 6.31],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_810932cffa64f2dc64c65f864a73de2a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fa8a4c85d345e8ab5c7986211ada2cdc = $(`<div id="html_fa8a4c85d345e8ab5c7986211ada2cdc" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Kolokuma/Opokuma<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 89<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 38.9°C         </div>`)[0];
+                popup_810932cffa64f2dc64c65f864a73de2a.setContent(html_fa8a4c85d345e8ab5c7986211ada2cdc);
+            
+        
+
+        circle_marker_0c526ea937d751bd271432e378b68d61.bindPopup(popup_810932cffa64f2dc64c65f864a73de2a)
+        ;
+
+        
+    
+    
+            var circle_marker_f71df34a9dcff28c9233715b3f1b38fc = L.circleMarker(
+                [4.54, 6.4],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_7dc98a78b81c0140e21f29d37a56ed64 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e7bff537f181d8201fc2d04bbe73ec46 = $(`<div id="html_e7bff537f181d8201fc2d04bbe73ec46" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Nembe<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 78<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 40.0°C         </div>`)[0];
+                popup_7dc98a78b81c0140e21f29d37a56ed64.setContent(html_e7bff537f181d8201fc2d04bbe73ec46);
+            
+        
+
+        circle_marker_f71df34a9dcff28c9233715b3f1b38fc.bindPopup(popup_7dc98a78b81c0140e21f29d37a56ed64)
+        ;
+
+        
+    
+    
+            var circle_marker_2fb18902b9366d25f34d31af557c721d = L.circleMarker(
+                [4.32, 6.24],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_c47ce122d8fde679f174e65464dc5476 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bb7c65f10984362f68877592c6ec7b3b = $(`<div id="html_bb7c65f10984362f68877592c6ec7b3b" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Brass<br>         <b>Severity:</b> Moderate<br>         <b>Age:</b> 13<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 39.4°C         </div>`)[0];
+                popup_c47ce122d8fde679f174e65464dc5476.setContent(html_bb7c65f10984362f68877592c6ec7b3b);
+            
+        
+
+        circle_marker_2fb18902b9366d25f34d31af557c721d.bindPopup(popup_c47ce122d8fde679f174e65464dc5476)
+        ;
+
+        
+    
+    
+            var circle_marker_52254aa5b37d64474143148ee33957bc = L.circleMarker(
+                [4.92, 6.26],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_1ece38ce4f92db5cdeb379210203bd6d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_81a8656e02615bfb493044bdb531b838 = $(`<div id="html_81a8656e02615bfb493044bdb531b838" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Yenagoa<br>         <b>Severity:</b> Moderate<br>         <b>Age:</b> 10<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 39.9°C         </div>`)[0];
+                popup_1ece38ce4f92db5cdeb379210203bd6d.setContent(html_81a8656e02615bfb493044bdb531b838);
+            
+        
+
+        circle_marker_52254aa5b37d64474143148ee33957bc.bindPopup(popup_1ece38ce4f92db5cdeb379210203bd6d)
+        ;
+
+        
+    
+    
+            var circle_marker_3b6e8b97b46cc7d3e76bbeaf7834908e = L.circleMarker(
+                [4.99, 6.28],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_cecd067bccc158f41528219becc6afe3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2686972748bb47b0e8cd9a9090b06d67 = $(`<div id="html_2686972748bb47b0e8cd9a9090b06d67" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Ogbia<br>         <b>Severity:</b> Low<br>         <b>Age:</b> 12<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 38.6°C         </div>`)[0];
+                popup_cecd067bccc158f41528219becc6afe3.setContent(html_2686972748bb47b0e8cd9a9090b06d67);
+            
+        
+
+        circle_marker_3b6e8b97b46cc7d3e76bbeaf7834908e.bindPopup(popup_cecd067bccc158f41528219becc6afe3)
+        ;
+
+        
+    
+    
+            var circle_marker_fa03f70e5351996243991e17caa78a4e = L.circleMarker(
+                [4.32, 6.24],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_1c8ff1d11083ef449f8fb5d24754cf58 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_81f15bc5999dd10ecfb03406ba5b9c4b = $(`<div id="html_81f15bc5999dd10ecfb03406ba5b9c4b" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Brass<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 1<br>         <b>Gender:</b> M<br>         <b>Temp:</b> 38.6°C         </div>`)[0];
+                popup_1c8ff1d11083ef449f8fb5d24754cf58.setContent(html_81f15bc5999dd10ecfb03406ba5b9c4b);
+            
+        
+
+        circle_marker_fa03f70e5351996243991e17caa78a4e.bindPopup(popup_1c8ff1d11083ef449f8fb5d24754cf58)
+        ;
+
+        
+    
+    
+            var circle_marker_0ed9c824a5137a41e84cbec0d9f7bbf7 = L.circleMarker(
+                [5.04, 5.73],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_75c057d082ae38f3a4a69213039c2f14 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_340a3ba886cbb9989f4539f1c5656b72 = $(`<div id="html_340a3ba886cbb9989f4539f1c5656b72" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Ekeremor<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 53<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 40.3°C         </div>`)[0];
+                popup_75c057d082ae38f3a4a69213039c2f14.setContent(html_340a3ba886cbb9989f4539f1c5656b72);
+            
+        
+
+        circle_marker_0ed9c824a5137a41e84cbec0d9f7bbf7.bindPopup(popup_75c057d082ae38f3a4a69213039c2f14)
+        ;
+
+        
+    
+    
+            var circle_marker_8487a65ae8c56a4e71a9b3e1883c1dba = L.circleMarker(
+                [4.8, 6.08],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_9256a75aa0fe4a6baaaa1e7d27242c83 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4d9e17b09c74c160ff216ad2b9585ce2 = $(`<div id="html_4d9e17b09c74c160ff216ad2b9585ce2" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Southern Ijaw<br>         <b>Severity:</b> Low<br>         <b>Age:</b> 40<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 38.8°C         </div>`)[0];
+                popup_9256a75aa0fe4a6baaaa1e7d27242c83.setContent(html_4d9e17b09c74c160ff216ad2b9585ce2);
+            
+        
+
+        circle_marker_8487a65ae8c56a4e71a9b3e1883c1dba.bindPopup(popup_9256a75aa0fe4a6baaaa1e7d27242c83)
+        ;
+
+        
+    
+    
+            var circle_marker_f2a3fdd6f58cba3a3b55d70b922d437e = L.circleMarker(
+                [4.8, 6.08],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_ab86f4853c167af5349e4cf602a51929 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_62ad435389409e56df5253ccb923c537 = $(`<div id="html_62ad435389409e56df5253ccb923c537" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Southern Ijaw<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 3<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 40.8°C         </div>`)[0];
+                popup_ab86f4853c167af5349e4cf602a51929.setContent(html_62ad435389409e56df5253ccb923c537);
+            
+        
+
+        circle_marker_f2a3fdd6f58cba3a3b55d70b922d437e.bindPopup(popup_ab86f4853c167af5349e4cf602a51929)
+        ;
+
+        
+    
+    
+            var circle_marker_de38fa1bf2a167601bbea2972f484333 = L.circleMarker(
+                [5.04, 5.73],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_04ec7479a660cfc292879f986dee35bb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7ed571a2666ac422142dba9969dfa526 = $(`<div id="html_7ed571a2666ac422142dba9969dfa526" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Ekeremor<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 87<br>         <b>Gender:</b> M<br>         <b>Temp:</b> 39.9°C         </div>`)[0];
+                popup_04ec7479a660cfc292879f986dee35bb.setContent(html_7ed571a2666ac422142dba9969dfa526);
+            
+        
+
+        circle_marker_de38fa1bf2a167601bbea2972f484333.bindPopup(popup_04ec7479a660cfc292879f986dee35bb)
+        ;
+
+        
+    
+    
+            var circle_marker_9cf74de70a95278d5b2a1185d38b3491 = L.circleMarker(
+                [4.54, 6.4],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_9b03ada87c1b48a60038f777d85b60c5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_be041bed62a4d511fd9de39214e0d7fb = $(`<div id="html_be041bed62a4d511fd9de39214e0d7fb" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Nembe<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 16<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 40.1°C         </div>`)[0];
+                popup_9b03ada87c1b48a60038f777d85b60c5.setContent(html_be041bed62a4d511fd9de39214e0d7fb);
+            
+        
+
+        circle_marker_9cf74de70a95278d5b2a1185d38b3491.bindPopup(popup_9b03ada87c1b48a60038f777d85b60c5)
+        ;
+
+        
+    
+    
+            var circle_marker_661693e17c199b0269f0111af94c7a20 = L.circleMarker(
+                [4.32, 6.24],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_16f2ae18407cf6cb04cded48ffa62fa0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dedbe465716efdebe7672ab9810b5bb0 = $(`<div id="html_dedbe465716efdebe7672ab9810b5bb0" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Brass<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 65<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 39.4°C         </div>`)[0];
+                popup_16f2ae18407cf6cb04cded48ffa62fa0.setContent(html_dedbe465716efdebe7672ab9810b5bb0);
+            
+        
+
+        circle_marker_661693e17c199b0269f0111af94c7a20.bindPopup(popup_16f2ae18407cf6cb04cded48ffa62fa0)
+        ;
+
+        
+    
+    
+            var circle_marker_00b7e32c92d95ed063905bcbceb7e93f = L.circleMarker(
+                [4.99, 6.28],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_1a0d2fe0a19167b6ee0bf49050b17503 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ad106534215474e01e3d69a52426d9f9 = $(`<div id="html_ad106534215474e01e3d69a52426d9f9" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Ogbia<br>         <b>Severity:</b> Low<br>         <b>Age:</b> 40<br>         <b>Gender:</b> M<br>         <b>Temp:</b> 38.8°C         </div>`)[0];
+                popup_1a0d2fe0a19167b6ee0bf49050b17503.setContent(html_ad106534215474e01e3d69a52426d9f9);
+            
+        
+
+        circle_marker_00b7e32c92d95ed063905bcbceb7e93f.bindPopup(popup_1a0d2fe0a19167b6ee0bf49050b17503)
+        ;
+
+        
+    
+    
+            var circle_marker_eadf2322d0225b3e0318b78a345d1987 = L.circleMarker(
+                [4.8, 6.08],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_ce112ae54e7b54fbf3b02747db7f8514 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6c11dc6abdb363322310847e74b7c84f = $(`<div id="html_6c11dc6abdb363322310847e74b7c84f" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Southern Ijaw<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 12<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 40.0°C         </div>`)[0];
+                popup_ce112ae54e7b54fbf3b02747db7f8514.setContent(html_6c11dc6abdb363322310847e74b7c84f);
+            
+        
+
+        circle_marker_eadf2322d0225b3e0318b78a345d1987.bindPopup(popup_ce112ae54e7b54fbf3b02747db7f8514)
+        ;
+
+        
+    
+    
+            var circle_marker_550179af9716f43ff8f48278997f9a99 = L.circleMarker(
+                [4.54, 6.4],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_b51f9a226cf3e1505feb1d5548b79ec5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e9338b25ee481d8c00ea8a1089206696 = $(`<div id="html_e9338b25ee481d8c00ea8a1089206696" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Nembe<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 64<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 39.6°C         </div>`)[0];
+                popup_b51f9a226cf3e1505feb1d5548b79ec5.setContent(html_e9338b25ee481d8c00ea8a1089206696);
+            
+        
+
+        circle_marker_550179af9716f43ff8f48278997f9a99.bindPopup(popup_b51f9a226cf3e1505feb1d5548b79ec5)
+        ;
+
+        
+    
+    
+            var circle_marker_cb0d3788ecd96b05da1860586385ac42 = L.circleMarker(
+                [4.92, 6.26],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_ab52fb7a959311e0cf66919179e8e378 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1d88fd0fa3d223e792b0fc1860475d9f = $(`<div id="html_1d88fd0fa3d223e792b0fc1860475d9f" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Yenagoa<br>         <b>Severity:</b> Moderate<br>         <b>Age:</b> 7<br>         <b>Gender:</b> M<br>         <b>Temp:</b> 39.0°C         </div>`)[0];
+                popup_ab52fb7a959311e0cf66919179e8e378.setContent(html_1d88fd0fa3d223e792b0fc1860475d9f);
+            
+        
+
+        circle_marker_cb0d3788ecd96b05da1860586385ac42.bindPopup(popup_ab52fb7a959311e0cf66919179e8e378)
+        ;
+
+        
+    
+    
+            var circle_marker_0c8635439d7710eebecdd2a18c5f390c = L.circleMarker(
+                [5.08, 6.31],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_9d9896c6c505b2926f55acedf032896e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_343d7cb14ea48ef54411ca9aa2207a6f = $(`<div id="html_343d7cb14ea48ef54411ca9aa2207a6f" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Kolokuma/Opokuma<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 34<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 40.2°C         </div>`)[0];
+                popup_9d9896c6c505b2926f55acedf032896e.setContent(html_343d7cb14ea48ef54411ca9aa2207a6f);
+            
+        
+
+        circle_marker_0c8635439d7710eebecdd2a18c5f390c.bindPopup(popup_9d9896c6c505b2926f55acedf032896e)
+        ;
+
+        
+    
+    
+            var circle_marker_23cd9b9fb62cd795deb0b41fd2111d76 = L.circleMarker(
+                [4.99, 6.28],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_2b4074d8649290cdbb0dfa7bd66137e2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_20297876c55b9fcdb00e1a841512d57f = $(`<div id="html_20297876c55b9fcdb00e1a841512d57f" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Ogbia<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 79<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 38.2°C         </div>`)[0];
+                popup_2b4074d8649290cdbb0dfa7bd66137e2.setContent(html_20297876c55b9fcdb00e1a841512d57f);
+            
+        
+
+        circle_marker_23cd9b9fb62cd795deb0b41fd2111d76.bindPopup(popup_2b4074d8649290cdbb0dfa7bd66137e2)
+        ;
+
+        
+    
+    
+            var circle_marker_90bc451670e4c58a975bf716e451d8d5 = L.circleMarker(
+                [5.16, 6.19],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_9cf13adb6c9a7e4b5affee683e96c2aa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4e988f9960662c78ad74a1dd342771c4 = $(`<div id="html_4e988f9960662c78ad74a1dd342771c4" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Sagbama<br>         <b>Severity:</b> Moderate<br>         <b>Age:</b> 10<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 39.0°C         </div>`)[0];
+                popup_9cf13adb6c9a7e4b5affee683e96c2aa.setContent(html_4e988f9960662c78ad74a1dd342771c4);
+            
+        
+
+        circle_marker_90bc451670e4c58a975bf716e451d8d5.bindPopup(popup_9cf13adb6c9a7e4b5affee683e96c2aa)
+        ;
+
+        
+    
+    
+            var circle_marker_274c8f6bc2efb5b5007c798b94283aea = L.circleMarker(
+                [4.99, 6.28],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_f347f7ea20c691c1c80870018c4354ae = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4338271fe7a2f123bfadbe7148ec3afb = $(`<div id="html_4338271fe7a2f123bfadbe7148ec3afb" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Ogbia<br>         <b>Severity:</b> Low<br>         <b>Age:</b> 5<br>         <b>Gender:</b> M<br>         <b>Temp:</b> 38.7°C         </div>`)[0];
+                popup_f347f7ea20c691c1c80870018c4354ae.setContent(html_4338271fe7a2f123bfadbe7148ec3afb);
+            
+        
+
+        circle_marker_274c8f6bc2efb5b5007c798b94283aea.bindPopup(popup_f347f7ea20c691c1c80870018c4354ae)
+        ;
+
+        
+    
+    
+            var circle_marker_3de1750dbdb5d9531cef468f8a805322 = L.circleMarker(
+                [4.32, 6.24],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_0d03a7f6486bd5a1ff5c2a3cf4fbb025 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4ba17cd339780a9b8fc3fd9980ba18a2 = $(`<div id="html_4ba17cd339780a9b8fc3fd9980ba18a2" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Brass<br>         <b>Severity:</b> Moderate<br>         <b>Age:</b> 46<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 39.1°C         </div>`)[0];
+                popup_0d03a7f6486bd5a1ff5c2a3cf4fbb025.setContent(html_4ba17cd339780a9b8fc3fd9980ba18a2);
+            
+        
+
+        circle_marker_3de1750dbdb5d9531cef468f8a805322.bindPopup(popup_0d03a7f6486bd5a1ff5c2a3cf4fbb025)
+        ;
+
+        
+    
+    
+            var circle_marker_9170f1483e48050d1bf1e51790884677 = L.circleMarker(
+                [4.99, 6.28],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_36ddf46dd2532270e831a8b6aca6f043 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_58bbeb75710cd1be384f1734e37d4381 = $(`<div id="html_58bbeb75710cd1be384f1734e37d4381" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Ogbia<br>         <b>Severity:</b> Moderate<br>         <b>Age:</b> 39<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 39.2°C         </div>`)[0];
+                popup_36ddf46dd2532270e831a8b6aca6f043.setContent(html_58bbeb75710cd1be384f1734e37d4381);
+            
+        
+
+        circle_marker_9170f1483e48050d1bf1e51790884677.bindPopup(popup_36ddf46dd2532270e831a8b6aca6f043)
+        ;
+
+        
+    
+    
+            var circle_marker_8d3868dce39f0e79677e90d65929bb3e = L.circleMarker(
+                [4.92, 6.26],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_44dda17d0a5ac012f1128b19541281b0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e8355de855ee44ef87e80ea5cea7c8f9 = $(`<div id="html_e8355de855ee44ef87e80ea5cea7c8f9" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Yenagoa<br>         <b>Severity:</b> Low<br>         <b>Age:</b> 51<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 38.6°C         </div>`)[0];
+                popup_44dda17d0a5ac012f1128b19541281b0.setContent(html_e8355de855ee44ef87e80ea5cea7c8f9);
+            
+        
+
+        circle_marker_8d3868dce39f0e79677e90d65929bb3e.bindPopup(popup_44dda17d0a5ac012f1128b19541281b0)
+        ;
+
+        
+    
+    
+            var circle_marker_fdb9a38501c4ab4ef901fc3fb434a1e9 = L.circleMarker(
+                [4.32, 6.24],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_5974a48a59ef85a45c4d1528e28a639f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_090e50bdba819a83943520cd33ee4a32 = $(`<div id="html_090e50bdba819a83943520cd33ee4a32" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Brass<br>         <b>Severity:</b> Low<br>         <b>Age:</b> 20<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 38.1°C         </div>`)[0];
+                popup_5974a48a59ef85a45c4d1528e28a639f.setContent(html_090e50bdba819a83943520cd33ee4a32);
+            
+        
+
+        circle_marker_fdb9a38501c4ab4ef901fc3fb434a1e9.bindPopup(popup_5974a48a59ef85a45c4d1528e28a639f)
+        ;
+
+        
+    
+    
+            var circle_marker_0f4d7160bfd47cddd345d9d3970ae8f4 = L.circleMarker(
+                [4.8, 6.08],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_b491f4c8a1ca44eca770d840923ec572 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a05876ceef848f3dfcc9e330da1cff80 = $(`<div id="html_a05876ceef848f3dfcc9e330da1cff80" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Southern Ijaw<br>         <b>Severity:</b> Low<br>         <b>Age:</b> 38<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 38.5°C         </div>`)[0];
+                popup_b491f4c8a1ca44eca770d840923ec572.setContent(html_a05876ceef848f3dfcc9e330da1cff80);
+            
+        
+
+        circle_marker_0f4d7160bfd47cddd345d9d3970ae8f4.bindPopup(popup_b491f4c8a1ca44eca770d840923ec572)
+        ;
+
+        
+    
+    
+            var circle_marker_4e0f39acf13ce2cd69a98ceec5269484 = L.circleMarker(
+                [5.04, 5.73],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_3abf5d59714fee4148db4869d09829ea = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dcb1be9454ae936b6bbdda42950a3792 = $(`<div id="html_dcb1be9454ae936b6bbdda42950a3792" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Ekeremor<br>         <b>Severity:</b> Moderate<br>         <b>Age:</b> 42<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 39.5°C         </div>`)[0];
+                popup_3abf5d59714fee4148db4869d09829ea.setContent(html_dcb1be9454ae936b6bbdda42950a3792);
+            
+        
+
+        circle_marker_4e0f39acf13ce2cd69a98ceec5269484.bindPopup(popup_3abf5d59714fee4148db4869d09829ea)
+        ;
+
+        
+    
+    
+            var circle_marker_788230a2d156da4a5b94b42187dc059c = L.circleMarker(
+                [4.8, 6.08],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_0b1802bd2e86f09df0323227ea00fe9c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d88fb97c6e9042817e4e8b8533518d07 = $(`<div id="html_d88fb97c6e9042817e4e8b8533518d07" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Southern Ijaw<br>         <b>Severity:</b> Moderate<br>         <b>Age:</b> 20<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 39.2°C         </div>`)[0];
+                popup_0b1802bd2e86f09df0323227ea00fe9c.setContent(html_d88fb97c6e9042817e4e8b8533518d07);
+            
+        
+
+        circle_marker_788230a2d156da4a5b94b42187dc059c.bindPopup(popup_0b1802bd2e86f09df0323227ea00fe9c)
+        ;
+
+        
+    
+    
+            var circle_marker_050c6e12af2c97998758a8d12759d9a0 = L.circleMarker(
+                [4.99, 6.28],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_786791c8ff722f52eb7a515bd8322059 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4c7016ad0f5e69600765ca38a2534615 = $(`<div id="html_4c7016ad0f5e69600765ca38a2534615" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Ogbia<br>         <b>Severity:</b> Low<br>         <b>Age:</b> 5<br>         <b>Gender:</b> M<br>         <b>Temp:</b> 38.2°C         </div>`)[0];
+                popup_786791c8ff722f52eb7a515bd8322059.setContent(html_4c7016ad0f5e69600765ca38a2534615);
+            
+        
+
+        circle_marker_050c6e12af2c97998758a8d12759d9a0.bindPopup(popup_786791c8ff722f52eb7a515bd8322059)
+        ;
+
+        
+    
+    
+            var circle_marker_3edb79882d5186eb64cfb2f0de88dfd6 = L.circleMarker(
+                [4.92, 6.26],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_c11377739b05605a7a5e99e890919813 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_df00f3c6a38bb5dda74c00443b8e635a = $(`<div id="html_df00f3c6a38bb5dda74c00443b8e635a" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Yenagoa<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 81<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 39.5°C         </div>`)[0];
+                popup_c11377739b05605a7a5e99e890919813.setContent(html_df00f3c6a38bb5dda74c00443b8e635a);
+            
+        
+
+        circle_marker_3edb79882d5186eb64cfb2f0de88dfd6.bindPopup(popup_c11377739b05605a7a5e99e890919813)
+        ;
+
+        
+    
+    
+            var circle_marker_42e046fa6ba34c8d6d6c184361dcac14 = L.circleMarker(
+                [4.99, 6.28],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_c57e222bb07d2758f9068d386eed3b05 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b42628f5c53b6385879ea295ef6a4d03 = $(`<div id="html_b42628f5c53b6385879ea295ef6a4d03" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Ogbia<br>         <b>Severity:</b> Low<br>         <b>Age:</b> 10<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 39.0°C         </div>`)[0];
+                popup_c57e222bb07d2758f9068d386eed3b05.setContent(html_b42628f5c53b6385879ea295ef6a4d03);
+            
+        
+
+        circle_marker_42e046fa6ba34c8d6d6c184361dcac14.bindPopup(popup_c57e222bb07d2758f9068d386eed3b05)
+        ;
+
+        
+    
+    
+            var circle_marker_32780864c106aa72a63e3ca4fdedeb25 = L.circleMarker(
+                [4.32, 6.24],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_7dfc0ddd93a4cf8e8bd1d2158e8d839d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2464eb4c2a7d7bee6ef47813df318e80 = $(`<div id="html_2464eb4c2a7d7bee6ef47813df318e80" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Brass<br>         <b>Severity:</b> Low<br>         <b>Age:</b> 46<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 38.9°C         </div>`)[0];
+                popup_7dfc0ddd93a4cf8e8bd1d2158e8d839d.setContent(html_2464eb4c2a7d7bee6ef47813df318e80);
+            
+        
+
+        circle_marker_32780864c106aa72a63e3ca4fdedeb25.bindPopup(popup_7dfc0ddd93a4cf8e8bd1d2158e8d839d)
+        ;
+
+        
+    
+    
+            var circle_marker_2beada110bfa35dc7f30d9108fb8f388 = L.circleMarker(
+                [4.99, 6.28],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_749813d59790d04a55da6114e4ee74f3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0728f7ceef3578c08dab91aef94925fd = $(`<div id="html_0728f7ceef3578c08dab91aef94925fd" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Ogbia<br>         <b>Severity:</b> Moderate<br>         <b>Age:</b> 56<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 39.3°C         </div>`)[0];
+                popup_749813d59790d04a55da6114e4ee74f3.setContent(html_0728f7ceef3578c08dab91aef94925fd);
+            
+        
+
+        circle_marker_2beada110bfa35dc7f30d9108fb8f388.bindPopup(popup_749813d59790d04a55da6114e4ee74f3)
+        ;
+
+        
+    
+    
+            var circle_marker_bf87e4056502eb68ce559213ac2ffb66 = L.circleMarker(
+                [4.54, 6.4],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_8d70ee4e188fe1a93d57d891bdbdaa20 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8c20126327084002793bd2c6bfb0c2d3 = $(`<div id="html_8c20126327084002793bd2c6bfb0c2d3" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Nembe<br>         <b>Severity:</b> Low<br>         <b>Age:</b> 33<br>         <b>Gender:</b> M<br>         <b>Temp:</b> 39.0°C         </div>`)[0];
+                popup_8d70ee4e188fe1a93d57d891bdbdaa20.setContent(html_8c20126327084002793bd2c6bfb0c2d3);
+            
+        
+
+        circle_marker_bf87e4056502eb68ce559213ac2ffb66.bindPopup(popup_8d70ee4e188fe1a93d57d891bdbdaa20)
+        ;
+
+        
+    
+    
+            var circle_marker_b097277cfc32d38e476d28316d29876d = L.circleMarker(
+                [5.04, 5.73],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_a12cf359e5b2c4127456daf098f8b55f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6a71f16a290ff2a8a2ab85ec1c0dd75b = $(`<div id="html_6a71f16a290ff2a8a2ab85ec1c0dd75b" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Ekeremor<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 20<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 40.2°C         </div>`)[0];
+                popup_a12cf359e5b2c4127456daf098f8b55f.setContent(html_6a71f16a290ff2a8a2ab85ec1c0dd75b);
+            
+        
+
+        circle_marker_b097277cfc32d38e476d28316d29876d.bindPopup(popup_a12cf359e5b2c4127456daf098f8b55f)
+        ;
+
+        
+    
+    
+            var circle_marker_d8f781388f6e07dda9c1c43c9ae8432e = L.circleMarker(
+                [5.08, 6.31],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_a2c11809fa52bde0b8783786a366a467 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2c4eea23af8ce0b5af86b7f73b048f41 = $(`<div id="html_2c4eea23af8ce0b5af86b7f73b048f41" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Kolokuma/Opokuma<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 75<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 39.3°C         </div>`)[0];
+                popup_a2c11809fa52bde0b8783786a366a467.setContent(html_2c4eea23af8ce0b5af86b7f73b048f41);
+            
+        
+
+        circle_marker_d8f781388f6e07dda9c1c43c9ae8432e.bindPopup(popup_a2c11809fa52bde0b8783786a366a467)
+        ;
+
+        
+    
+    
+            var circle_marker_a7bfcfb998b6b5f00336f9d1705f3531 = L.circleMarker(
+                [4.32, 6.24],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_aa7d3e5a3961c040e4435c0040ccb031 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e99bb9c7c373003b181030e991584a49 = $(`<div id="html_e99bb9c7c373003b181030e991584a49" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Brass<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 2<br>         <b>Gender:</b> M<br>         <b>Temp:</b> 39.6°C         </div>`)[0];
+                popup_aa7d3e5a3961c040e4435c0040ccb031.setContent(html_e99bb9c7c373003b181030e991584a49);
+            
+        
+
+        circle_marker_a7bfcfb998b6b5f00336f9d1705f3531.bindPopup(popup_aa7d3e5a3961c040e4435c0040ccb031)
+        ;
+
+        
+    
+    
+            var circle_marker_b6c28ffe23a20cc4e0001555aaf48913 = L.circleMarker(
+                [4.92, 6.26],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_1e7b405146748981bb0cb04d35f2ed4e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_83cfc7bff95a760594695153f4f62af2 = $(`<div id="html_83cfc7bff95a760594695153f4f62af2" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Yenagoa<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 34<br>         <b>Gender:</b> M<br>         <b>Temp:</b> 40.2°C         </div>`)[0];
+                popup_1e7b405146748981bb0cb04d35f2ed4e.setContent(html_83cfc7bff95a760594695153f4f62af2);
+            
+        
+
+        circle_marker_b6c28ffe23a20cc4e0001555aaf48913.bindPopup(popup_1e7b405146748981bb0cb04d35f2ed4e)
+        ;
+
+        
+    
+    
+            var circle_marker_b1e293c9fdbc56f14d50233ddcc8ffe5 = L.circleMarker(
+                [4.32, 6.24],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_a31752a2eaa596871e0ffaf795fa6642 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a0a1ab059714be7d47c90c769633f528 = $(`<div id="html_a0a1ab059714be7d47c90c769633f528" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Brass<br>         <b>Severity:</b> Low<br>         <b>Age:</b> 48<br>         <b>Gender:</b> M<br>         <b>Temp:</b> 38.8°C         </div>`)[0];
+                popup_a31752a2eaa596871e0ffaf795fa6642.setContent(html_a0a1ab059714be7d47c90c769633f528);
+            
+        
+
+        circle_marker_b1e293c9fdbc56f14d50233ddcc8ffe5.bindPopup(popup_a31752a2eaa596871e0ffaf795fa6642)
+        ;
+
+        
+    
+    
+            var circle_marker_46669e2d2596c3b245c57104ad647dd0 = L.circleMarker(
+                [4.32, 6.24],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_a243993db0709f90c081b47953de4ebb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_32c85466e958bc897f4a0d5096a78a8e = $(`<div id="html_32c85466e958bc897f4a0d5096a78a8e" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Brass<br>         <b>Severity:</b> Moderate<br>         <b>Age:</b> 51<br>         <b>Gender:</b> M<br>         <b>Temp:</b> 39.0°C         </div>`)[0];
+                popup_a243993db0709f90c081b47953de4ebb.setContent(html_32c85466e958bc897f4a0d5096a78a8e);
+            
+        
+
+        circle_marker_46669e2d2596c3b245c57104ad647dd0.bindPopup(popup_a243993db0709f90c081b47953de4ebb)
+        ;
+
+        
+    
+    
+            var circle_marker_fb0ff88fc90ec7ea7ea18aceebb8aff1 = L.circleMarker(
+                [4.8, 6.08],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_a30b67a59cde3937f779607b79f84376 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c3f95b7572ce351b820087980eebff08 = $(`<div id="html_c3f95b7572ce351b820087980eebff08" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Southern Ijaw<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 1<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 38.6°C         </div>`)[0];
+                popup_a30b67a59cde3937f779607b79f84376.setContent(html_c3f95b7572ce351b820087980eebff08);
+            
+        
+
+        circle_marker_fb0ff88fc90ec7ea7ea18aceebb8aff1.bindPopup(popup_a30b67a59cde3937f779607b79f84376)
+        ;
+
+        
+    
+    
+            var circle_marker_5d8b05af533cdea1caf7d6dadf78421c = L.circleMarker(
+                [5.04, 5.73],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_002a7055d8fadd6c63594517fff850f1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bb2986459ad0038454a7590bd6daa8ea = $(`<div id="html_bb2986459ad0038454a7590bd6daa8ea" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Ekeremor<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 76<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 39.7°C         </div>`)[0];
+                popup_002a7055d8fadd6c63594517fff850f1.setContent(html_bb2986459ad0038454a7590bd6daa8ea);
+            
+        
+
+        circle_marker_5d8b05af533cdea1caf7d6dadf78421c.bindPopup(popup_002a7055d8fadd6c63594517fff850f1)
+        ;
+
+        
+    
+    
+            var circle_marker_e29feb47ff1d46ae7aa9e2ee8bac27d6 = L.circleMarker(
+                [4.99, 6.28],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_5e7846f97a361211cd998eb25784381b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_83095f25fc446b3002d679b62e1e1904 = $(`<div id="html_83095f25fc446b3002d679b62e1e1904" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Ogbia<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 6<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 40.2°C         </div>`)[0];
+                popup_5e7846f97a361211cd998eb25784381b.setContent(html_83095f25fc446b3002d679b62e1e1904);
+            
+        
+
+        circle_marker_e29feb47ff1d46ae7aa9e2ee8bac27d6.bindPopup(popup_5e7846f97a361211cd998eb25784381b)
+        ;
+
+        
+    
+    
+            var circle_marker_4ac31fb69210552b0b406bdde61b39b6 = L.circleMarker(
+                [5.16, 6.19],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_e829ea71fa5d2af18f0e75b34524fdde = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5538d94395a0e3436913d8df5c010d8e = $(`<div id="html_5538d94395a0e3436913d8df5c010d8e" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Sagbama<br>         <b>Severity:</b> Low<br>         <b>Age:</b> 44<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 38.9°C         </div>`)[0];
+                popup_e829ea71fa5d2af18f0e75b34524fdde.setContent(html_5538d94395a0e3436913d8df5c010d8e);
+            
+        
+
+        circle_marker_4ac31fb69210552b0b406bdde61b39b6.bindPopup(popup_e829ea71fa5d2af18f0e75b34524fdde)
+        ;
+
+        
+    
+    
+            var circle_marker_9b2bbf9b93bcdc11f1835a482726c467 = L.circleMarker(
+                [5.04, 5.73],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_5ffc712aaaaab6c4deefbf15dab7f3a4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2f0e0a30f4ea539e7d4c684a40965632 = $(`<div id="html_2f0e0a30f4ea539e7d4c684a40965632" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Ekeremor<br>         <b>Severity:</b> Moderate<br>         <b>Age:</b> 51<br>         <b>Gender:</b> M<br>         <b>Temp:</b> 39.8°C         </div>`)[0];
+                popup_5ffc712aaaaab6c4deefbf15dab7f3a4.setContent(html_2f0e0a30f4ea539e7d4c684a40965632);
+            
+        
+
+        circle_marker_9b2bbf9b93bcdc11f1835a482726c467.bindPopup(popup_5ffc712aaaaab6c4deefbf15dab7f3a4)
+        ;
+
+        
+    
+    
+            var circle_marker_0b73904cae4309d81b6bb6c93cb2f245 = L.circleMarker(
+                [4.92, 6.26],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_e558788ae1cea5dd7a6c0302a510b77e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_17bd4b2d43d4c9769c50ecba3ccc84c7 = $(`<div id="html_17bd4b2d43d4c9769c50ecba3ccc84c7" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Yenagoa<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 37<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 40.1°C         </div>`)[0];
+                popup_e558788ae1cea5dd7a6c0302a510b77e.setContent(html_17bd4b2d43d4c9769c50ecba3ccc84c7);
+            
+        
+
+        circle_marker_0b73904cae4309d81b6bb6c93cb2f245.bindPopup(popup_e558788ae1cea5dd7a6c0302a510b77e)
+        ;
+
+        
+    
+    
+            var circle_marker_05e799429ef76b27d95ff2b567b067da = L.circleMarker(
+                [5.08, 6.31],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_7885fcb725ccd4693ca019f6a75606f4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7232f283a3fc180ed692c57d2d975b66 = $(`<div id="html_7232f283a3fc180ed692c57d2d975b66" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Kolokuma/Opokuma<br>         <b>Severity:</b> Severe<br>         <b>Age:</b> 1<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 39.1°C         </div>`)[0];
+                popup_7885fcb725ccd4693ca019f6a75606f4.setContent(html_7232f283a3fc180ed692c57d2d975b66);
+            
+        
+
+        circle_marker_05e799429ef76b27d95ff2b567b067da.bindPopup(popup_7885fcb725ccd4693ca019f6a75606f4)
+        ;
+
+        
+    
+    
+            var circle_marker_13a9ede19238b901667f5994d89dea72 = L.circleMarker(
+                [4.99, 6.28],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_71082b139fc20b2c3e3113c9f6d3da81 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bcf65606712b9ae72a06f23891a628f6 = $(`<div id="html_bcf65606712b9ae72a06f23891a628f6" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Ogbia<br>         <b>Severity:</b> Moderate<br>         <b>Age:</b> 16<br>         <b>Gender:</b> M<br>         <b>Temp:</b> 39.9°C         </div>`)[0];
+                popup_71082b139fc20b2c3e3113c9f6d3da81.setContent(html_bcf65606712b9ae72a06f23891a628f6);
+            
+        
+
+        circle_marker_13a9ede19238b901667f5994d89dea72.bindPopup(popup_71082b139fc20b2c3e3113c9f6d3da81)
+        ;
+
+        
+    
+    
+            var circle_marker_358c3fef8156669f845447c8e4536bab = L.circleMarker(
+                [4.8, 6.08],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_8d1739c1366556281b09a523a266a9c4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c2cd5e24fcafc9d034009d53a08cb40e = $(`<div id="html_c2cd5e24fcafc9d034009d53a08cb40e" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Southern Ijaw<br>         <b>Severity:</b> Moderate<br>         <b>Age:</b> 10<br>         <b>Gender:</b> M<br>         <b>Temp:</b> 39.2°C         </div>`)[0];
+                popup_8d1739c1366556281b09a523a266a9c4.setContent(html_c2cd5e24fcafc9d034009d53a08cb40e);
+            
+        
+
+        circle_marker_358c3fef8156669f845447c8e4536bab.bindPopup(popup_8d1739c1366556281b09a523a266a9c4)
+        ;
+
+        
+    
+    
+            var circle_marker_291b05a9a04e8fb56490502718555273 = L.circleMarker(
+                [4.8, 6.08],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_4f219c1555e0b90cf0a1e0e54e4d6b43 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_742e3fa9127983750032f2687e7b697b = $(`<div id="html_742e3fa9127983750032f2687e7b697b" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Southern Ijaw<br>         <b>Severity:</b> Low<br>         <b>Age:</b> 26<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 38.8°C         </div>`)[0];
+                popup_4f219c1555e0b90cf0a1e0e54e4d6b43.setContent(html_742e3fa9127983750032f2687e7b697b);
+            
+        
+
+        circle_marker_291b05a9a04e8fb56490502718555273.bindPopup(popup_4f219c1555e0b90cf0a1e0e54e4d6b43)
+        ;
+
+        
+    
+    
+            var circle_marker_1f60ebb2f2064526446cb97d9249c5a0 = L.circleMarker(
+                [5.16, 6.19],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_e55a5a74c8eb49335f518a776a257c59 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_af9801f84137cff24e2c3ee78871ac21 = $(`<div id="html_af9801f84137cff24e2c3ee78871ac21" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Sagbama<br>         <b>Severity:</b> Moderate<br>         <b>Age:</b> 17<br>         <b>Gender:</b> F<br>         <b>Temp:</b> 39.4°C         </div>`)[0];
+                popup_e55a5a74c8eb49335f518a776a257c59.setContent(html_af9801f84137cff24e2c3ee78871ac21);
+            
+        
+
+        circle_marker_1f60ebb2f2064526446cb97d9249c5a0.bindPopup(popup_e55a5a74c8eb49335f518a776a257c59)
+        ;
+
+        
+    
+    
+            var circle_marker_be10d9fc4c20963133476f7007a8f065 = L.circleMarker(
+                [4.99, 6.28],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_db0bb92e92473394209487b47c9dbc3f);
+        
+    
+        var popup_be853926a1dd88a85c1ecca8aefcd34c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7d92b5a57bae48f3e608408dfed342aa = $(`<div id="html_7d92b5a57bae48f3e608408dfed342aa" style="width: 100.0%; height: 100.0%;">         <b>LGA:</b> Ogbia<br>         <b>Severity:</b> Low<br>         <b>Age:</b> 14<br>         <b>Gender:</b> M<br>         <b>Temp:</b> 38.7°C         </div>`)[0];
+                popup_be853926a1dd88a85c1ecca8aefcd34c.setContent(html_7d92b5a57bae48f3e608408dfed342aa);
+            
+        
+
+        circle_marker_be10d9fc4c20963133476f7007a8f065.bindPopup(popup_be853926a1dd88a85c1ecca8aefcd34c)
+        ;
+
+        
+    
+</script>
+</html>

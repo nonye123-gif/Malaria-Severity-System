@@ -1,0 +1,2386 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_7ef0514077f3f530c00f7f5fd12ba0b1 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_7ef0514077f3f530c00f7f5fd12ba0b1" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_7ef0514077f3f530c00f7f5fd12ba0b1 = L.map(
+                "map_7ef0514077f3f530c00f7f5fd12ba0b1",
+                {
+                    center: [4.848143333333334, 6.191036666666667],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 9,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_01229aa2e4103e946917c7379333d15d = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_01229aa2e4103e946917c7379333d15d.addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+            var circle_marker_98b93b3a292df84fde730fa433d812ec = L.circleMarker(
+                [4.54, 6.4],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_aa894fe024b71f1ae58492420a139406 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8ff60608efda85142b33df94d9febca2 = $(`<div id="html_8ff60608efda85142b33df94d9febca2" style="width: 100.0%; height: 100.0%;">Nembe - Age: 64</div>`)[0];
+                popup_aa894fe024b71f1ae58492420a139406.setContent(html_8ff60608efda85142b33df94d9febca2);
+            
+        
+
+        circle_marker_98b93b3a292df84fde730fa433d812ec.bindPopup(popup_aa894fe024b71f1ae58492420a139406)
+        ;
+
+        
+    
+    
+            var circle_marker_6c4acea7b987be24b07d5d94a40af50c = L.circleMarker(
+                [4.8, 6.08],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_06698deaaefb97952a26fe9d32eb179a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_326bb37c05ddb4f45cd359c39cfa8ad9 = $(`<div id="html_326bb37c05ddb4f45cd359c39cfa8ad9" style="width: 100.0%; height: 100.0%;">Southern Ijaw - Age: 2</div>`)[0];
+                popup_06698deaaefb97952a26fe9d32eb179a.setContent(html_326bb37c05ddb4f45cd359c39cfa8ad9);
+            
+        
+
+        circle_marker_6c4acea7b987be24b07d5d94a40af50c.bindPopup(popup_06698deaaefb97952a26fe9d32eb179a)
+        ;
+
+        
+    
+    
+            var circle_marker_4693ab8781350a872a4ed8d0f2fd5ab1 = L.circleMarker(
+                [4.54, 6.4],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_ed82729b341536abafe2353c23db284d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_73e59ac0ab53ea68b05daefc9c4ec46e = $(`<div id="html_73e59ac0ab53ea68b05daefc9c4ec46e" style="width: 100.0%; height: 100.0%;">Nembe - Age: 14</div>`)[0];
+                popup_ed82729b341536abafe2353c23db284d.setContent(html_73e59ac0ab53ea68b05daefc9c4ec46e);
+            
+        
+
+        circle_marker_4693ab8781350a872a4ed8d0f2fd5ab1.bindPopup(popup_ed82729b341536abafe2353c23db284d)
+        ;
+
+        
+    
+    
+            var circle_marker_5a0f84d9506240e299b97ee73d34eb99 = L.circleMarker(
+                [4.99, 6.28],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_08f8ba8d9faad1bde66d520f94e382ca = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0996d586d7b432d16653d9fd6602c76a = $(`<div id="html_0996d586d7b432d16653d9fd6602c76a" style="width: 100.0%; height: 100.0%;">Ogbia - Age: 42</div>`)[0];
+                popup_08f8ba8d9faad1bde66d520f94e382ca.setContent(html_0996d586d7b432d16653d9fd6602c76a);
+            
+        
+
+        circle_marker_5a0f84d9506240e299b97ee73d34eb99.bindPopup(popup_08f8ba8d9faad1bde66d520f94e382ca)
+        ;
+
+        
+    
+    
+            var circle_marker_9f664e5214d90c8c612d91d71f88325f = L.circleMarker(
+                [5.08, 6.31],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_d6788952195cae612b9aaa4cdec868b2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3ae54b4e8ed0cf6632b3886844550807 = $(`<div id="html_3ae54b4e8ed0cf6632b3886844550807" style="width: 100.0%; height: 100.0%;">Kolokuma/Opokuma - Age: 70</div>`)[0];
+                popup_d6788952195cae612b9aaa4cdec868b2.setContent(html_3ae54b4e8ed0cf6632b3886844550807);
+            
+        
+
+        circle_marker_9f664e5214d90c8c612d91d71f88325f.bindPopup(popup_d6788952195cae612b9aaa4cdec868b2)
+        ;
+
+        
+    
+    
+            var circle_marker_11a5d48c3ca2418db0c37cda72321313 = L.circleMarker(
+                [5.08, 6.31],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_054b50c0ed818b44ffdeb1ae3c95c3b0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_31ec61f95d2ecd466ecf43f4ce385333 = $(`<div id="html_31ec61f95d2ecd466ecf43f4ce385333" style="width: 100.0%; height: 100.0%;">Kolokuma/Opokuma - Age: 24</div>`)[0];
+                popup_054b50c0ed818b44ffdeb1ae3c95c3b0.setContent(html_31ec61f95d2ecd466ecf43f4ce385333);
+            
+        
+
+        circle_marker_11a5d48c3ca2418db0c37cda72321313.bindPopup(popup_054b50c0ed818b44ffdeb1ae3c95c3b0)
+        ;
+
+        
+    
+    
+            var circle_marker_fc59dfcbb6224ced3fc9aa6e79484111 = L.circleMarker(
+                [4.8, 6.08],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_437ac79e58c7f651058c3b4add682ccc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4a4270ae3c4cbd07252cba68bcacf9e7 = $(`<div id="html_4a4270ae3c4cbd07252cba68bcacf9e7" style="width: 100.0%; height: 100.0%;">Southern Ijaw - Age: 57</div>`)[0];
+                popup_437ac79e58c7f651058c3b4add682ccc.setContent(html_4a4270ae3c4cbd07252cba68bcacf9e7);
+            
+        
+
+        circle_marker_fc59dfcbb6224ced3fc9aa6e79484111.bindPopup(popup_437ac79e58c7f651058c3b4add682ccc)
+        ;
+
+        
+    
+    
+            var circle_marker_ebc891bb2a566921a3f02cb5c6788be1 = L.circleMarker(
+                [5.04, 5.73],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_4d14293da0edb17659befc90a3b18aea = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_19d71af8b521519c51718e62be4ac963 = $(`<div id="html_19d71af8b521519c51718e62be4ac963" style="width: 100.0%; height: 100.0%;">Ekeremor - Age: 2</div>`)[0];
+                popup_4d14293da0edb17659befc90a3b18aea.setContent(html_19d71af8b521519c51718e62be4ac963);
+            
+        
+
+        circle_marker_ebc891bb2a566921a3f02cb5c6788be1.bindPopup(popup_4d14293da0edb17659befc90a3b18aea)
+        ;
+
+        
+    
+    
+            var circle_marker_68633caf809a30fb7705aad2069f788e = L.circleMarker(
+                [5.08, 6.31],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_4cc1b81e8e6b0552cdc57c5956745f1e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c016600bb2a9c7b491776644a24dc7df = $(`<div id="html_c016600bb2a9c7b491776644a24dc7df" style="width: 100.0%; height: 100.0%;">Kolokuma/Opokuma - Age: 2</div>`)[0];
+                popup_4cc1b81e8e6b0552cdc57c5956745f1e.setContent(html_c016600bb2a9c7b491776644a24dc7df);
+            
+        
+
+        circle_marker_68633caf809a30fb7705aad2069f788e.bindPopup(popup_4cc1b81e8e6b0552cdc57c5956745f1e)
+        ;
+
+        
+    
+    
+            var circle_marker_440505e3dab8e0555f7a84893e805e60 = L.circleMarker(
+                [5.16, 6.19],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_b96f35e0bc9855d1c654edfd9e40dd37 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cc736710db8783d2b6eb4207fc284612 = $(`<div id="html_cc736710db8783d2b6eb4207fc284612" style="width: 100.0%; height: 100.0%;">Sagbama - Age: 4</div>`)[0];
+                popup_b96f35e0bc9855d1c654edfd9e40dd37.setContent(html_cc736710db8783d2b6eb4207fc284612);
+            
+        
+
+        circle_marker_440505e3dab8e0555f7a84893e805e60.bindPopup(popup_b96f35e0bc9855d1c654edfd9e40dd37)
+        ;
+
+        
+    
+    
+            var circle_marker_dcb00015529d22032521cfc05a960c06 = L.circleMarker(
+                [5.16, 6.19],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_76dd67f98e1fda8b6fdc0fa60b733421 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cb0725dd6da449ba0815f9a32587229b = $(`<div id="html_cb0725dd6da449ba0815f9a32587229b" style="width: 100.0%; height: 100.0%;">Sagbama - Age: 46</div>`)[0];
+                popup_76dd67f98e1fda8b6fdc0fa60b733421.setContent(html_cb0725dd6da449ba0815f9a32587229b);
+            
+        
+
+        circle_marker_dcb00015529d22032521cfc05a960c06.bindPopup(popup_76dd67f98e1fda8b6fdc0fa60b733421)
+        ;
+
+        
+    
+    
+            var circle_marker_f6f6d49f23e5be27f5d6b192f1aec2b3 = L.circleMarker(
+                [4.92, 6.26],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_98637902923bf9b561015e938a61f89e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d2c2bcef4f8c10a56e9496bb992346e7 = $(`<div id="html_d2c2bcef4f8c10a56e9496bb992346e7" style="width: 100.0%; height: 100.0%;">Yenagoa - Age: 77</div>`)[0];
+                popup_98637902923bf9b561015e938a61f89e.setContent(html_d2c2bcef4f8c10a56e9496bb992346e7);
+            
+        
+
+        circle_marker_f6f6d49f23e5be27f5d6b192f1aec2b3.bindPopup(popup_98637902923bf9b561015e938a61f89e)
+        ;
+
+        
+    
+    
+            var circle_marker_a3b46fa6eea198eef58f7a7de305b030 = L.circleMarker(
+                [5.08, 6.31],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_7ed2d8373d3ead829cf4db6c3828e804 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ec45142f970b18fa69813a1eb5df202e = $(`<div id="html_ec45142f970b18fa69813a1eb5df202e" style="width: 100.0%; height: 100.0%;">Kolokuma/Opokuma - Age: 63</div>`)[0];
+                popup_7ed2d8373d3ead829cf4db6c3828e804.setContent(html_ec45142f970b18fa69813a1eb5df202e);
+            
+        
+
+        circle_marker_a3b46fa6eea198eef58f7a7de305b030.bindPopup(popup_7ed2d8373d3ead829cf4db6c3828e804)
+        ;
+
+        
+    
+    
+            var circle_marker_7866b2a34f4836087c1aa2158cc3a16c = L.circleMarker(
+                [4.54, 6.4],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_cd3f1dd8a2b4e74293eed8eb6424a4c7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9628eb2b8ee94b73523e541f9ad41e74 = $(`<div id="html_9628eb2b8ee94b73523e541f9ad41e74" style="width: 100.0%; height: 100.0%;">Nembe - Age: 3</div>`)[0];
+                popup_cd3f1dd8a2b4e74293eed8eb6424a4c7.setContent(html_9628eb2b8ee94b73523e541f9ad41e74);
+            
+        
+
+        circle_marker_7866b2a34f4836087c1aa2158cc3a16c.bindPopup(popup_cd3f1dd8a2b4e74293eed8eb6424a4c7)
+        ;
+
+        
+    
+    
+            var circle_marker_0ab6d141359cb677549488a38733ba54 = L.circleMarker(
+                [4.32, 6.24],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_adac67db2f7c8a4f70380783507a66f1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9b6dcd9ad2a956b31208daf0c28ff978 = $(`<div id="html_9b6dcd9ad2a956b31208daf0c28ff978" style="width: 100.0%; height: 100.0%;">Brass - Age: 65</div>`)[0];
+                popup_adac67db2f7c8a4f70380783507a66f1.setContent(html_9b6dcd9ad2a956b31208daf0c28ff978);
+            
+        
+
+        circle_marker_0ab6d141359cb677549488a38733ba54.bindPopup(popup_adac67db2f7c8a4f70380783507a66f1)
+        ;
+
+        
+    
+    
+            var circle_marker_2b40033148dfc2ec762b866d6a92f599 = L.circleMarker(
+                [5.08, 6.31],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_8931845382474aff1ceda17fadfa8672 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c70ba50cea927632bdb7ea7dcb8db74e = $(`<div id="html_c70ba50cea927632bdb7ea7dcb8db74e" style="width: 100.0%; height: 100.0%;">Kolokuma/Opokuma - Age: 78</div>`)[0];
+                popup_8931845382474aff1ceda17fadfa8672.setContent(html_c70ba50cea927632bdb7ea7dcb8db74e);
+            
+        
+
+        circle_marker_2b40033148dfc2ec762b866d6a92f599.bindPopup(popup_8931845382474aff1ceda17fadfa8672)
+        ;
+
+        
+    
+    
+            var circle_marker_279e02e66719c71df3fc7148e7ba12c0 = L.circleMarker(
+                [4.32, 6.24],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_f2dd74a4533b0b595a57189f4c221faa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9f03cd4c316609e64bfc8a8ac940565e = $(`<div id="html_9f03cd4c316609e64bfc8a8ac940565e" style="width: 100.0%; height: 100.0%;">Brass - Age: 0</div>`)[0];
+                popup_f2dd74a4533b0b595a57189f4c221faa.setContent(html_9f03cd4c316609e64bfc8a8ac940565e);
+            
+        
+
+        circle_marker_279e02e66719c71df3fc7148e7ba12c0.bindPopup(popup_f2dd74a4533b0b595a57189f4c221faa)
+        ;
+
+        
+    
+    
+            var circle_marker_61151834801995b6a86ec4ec095ee24b = L.circleMarker(
+                [4.54, 6.4],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_5de0e92b053c4e651de34e6d69563f70 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d4012e8ba5b254ee1017844a7907c574 = $(`<div id="html_d4012e8ba5b254ee1017844a7907c574" style="width: 100.0%; height: 100.0%;">Nembe - Age: 79</div>`)[0];
+                popup_5de0e92b053c4e651de34e6d69563f70.setContent(html_d4012e8ba5b254ee1017844a7907c574);
+            
+        
+
+        circle_marker_61151834801995b6a86ec4ec095ee24b.bindPopup(popup_5de0e92b053c4e651de34e6d69563f70)
+        ;
+
+        
+    
+    
+            var circle_marker_9761efc304451574715665fcdb9f19da = L.circleMarker(
+                [5.04, 5.73],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_3a1d99a3e022f27a97a6057a87d00f2d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_27f2b033d2389bb78fc75d03d15f6da1 = $(`<div id="html_27f2b033d2389bb78fc75d03d15f6da1" style="width: 100.0%; height: 100.0%;">Ekeremor - Age: 80</div>`)[0];
+                popup_3a1d99a3e022f27a97a6057a87d00f2d.setContent(html_27f2b033d2389bb78fc75d03d15f6da1);
+            
+        
+
+        circle_marker_9761efc304451574715665fcdb9f19da.bindPopup(popup_3a1d99a3e022f27a97a6057a87d00f2d)
+        ;
+
+        
+    
+    
+            var circle_marker_3539ddae572ce34020966d7ed1f319e4 = L.circleMarker(
+                [5.08, 6.31],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_0be5eaac17364893b1067b8c864a16ce = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0e6887b5cfdc40ea195b0e35f823b23d = $(`<div id="html_0e6887b5cfdc40ea195b0e35f823b23d" style="width: 100.0%; height: 100.0%;">Kolokuma/Opokuma - Age: 89</div>`)[0];
+                popup_0be5eaac17364893b1067b8c864a16ce.setContent(html_0e6887b5cfdc40ea195b0e35f823b23d);
+            
+        
+
+        circle_marker_3539ddae572ce34020966d7ed1f319e4.bindPopup(popup_0be5eaac17364893b1067b8c864a16ce)
+        ;
+
+        
+    
+    
+            var circle_marker_ee3cdfca02ede74e5ceb27b6a76301ff = L.circleMarker(
+                [4.54, 6.4],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_4deff8c017540012091fdee11127ad77 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d548b1aa40d982367ea760423c37f607 = $(`<div id="html_d548b1aa40d982367ea760423c37f607" style="width: 100.0%; height: 100.0%;">Nembe - Age: 78</div>`)[0];
+                popup_4deff8c017540012091fdee11127ad77.setContent(html_d548b1aa40d982367ea760423c37f607);
+            
+        
+
+        circle_marker_ee3cdfca02ede74e5ceb27b6a76301ff.bindPopup(popup_4deff8c017540012091fdee11127ad77)
+        ;
+
+        
+    
+    
+            var circle_marker_69d7d424993142e738190308aefb8c9d = L.circleMarker(
+                [4.32, 6.24],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_7f61df8d62640e02e74f2bd8c4d8990b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ca8d5334467e743ea87b7b1af81b209c = $(`<div id="html_ca8d5334467e743ea87b7b1af81b209c" style="width: 100.0%; height: 100.0%;">Brass - Age: 1</div>`)[0];
+                popup_7f61df8d62640e02e74f2bd8c4d8990b.setContent(html_ca8d5334467e743ea87b7b1af81b209c);
+            
+        
+
+        circle_marker_69d7d424993142e738190308aefb8c9d.bindPopup(popup_7f61df8d62640e02e74f2bd8c4d8990b)
+        ;
+
+        
+    
+    
+            var circle_marker_cda4579b2dc79f906dc72bec09f9b9db = L.circleMarker(
+                [5.04, 5.73],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_920e95e23ee8e91f53278af4058e1fc3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_db876fa9b20dd669eb65ed09b089d726 = $(`<div id="html_db876fa9b20dd669eb65ed09b089d726" style="width: 100.0%; height: 100.0%;">Ekeremor - Age: 53</div>`)[0];
+                popup_920e95e23ee8e91f53278af4058e1fc3.setContent(html_db876fa9b20dd669eb65ed09b089d726);
+            
+        
+
+        circle_marker_cda4579b2dc79f906dc72bec09f9b9db.bindPopup(popup_920e95e23ee8e91f53278af4058e1fc3)
+        ;
+
+        
+    
+    
+            var circle_marker_cbbf03cd9fec3ac5f80c8c95e27c89a0 = L.circleMarker(
+                [4.8, 6.08],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_ea0eca3913c06c2a2f6a948b5b0a9c1e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ae200bb70f26c3b876b17cdfed1cd194 = $(`<div id="html_ae200bb70f26c3b876b17cdfed1cd194" style="width: 100.0%; height: 100.0%;">Southern Ijaw - Age: 3</div>`)[0];
+                popup_ea0eca3913c06c2a2f6a948b5b0a9c1e.setContent(html_ae200bb70f26c3b876b17cdfed1cd194);
+            
+        
+
+        circle_marker_cbbf03cd9fec3ac5f80c8c95e27c89a0.bindPopup(popup_ea0eca3913c06c2a2f6a948b5b0a9c1e)
+        ;
+
+        
+    
+    
+            var circle_marker_e6e0db231ba4b5cc2bd594cd07467b96 = L.circleMarker(
+                [5.04, 5.73],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_9cafad40bf4ea721af5457ce54d83125 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7e215b26d8d98ea1130a055c405287d6 = $(`<div id="html_7e215b26d8d98ea1130a055c405287d6" style="width: 100.0%; height: 100.0%;">Ekeremor - Age: 87</div>`)[0];
+                popup_9cafad40bf4ea721af5457ce54d83125.setContent(html_7e215b26d8d98ea1130a055c405287d6);
+            
+        
+
+        circle_marker_e6e0db231ba4b5cc2bd594cd07467b96.bindPopup(popup_9cafad40bf4ea721af5457ce54d83125)
+        ;
+
+        
+    
+    
+            var circle_marker_3bb013b8a653cc1236354b381ba689e4 = L.circleMarker(
+                [4.54, 6.4],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_ecf831ec8bcb11f860cdd0260547a9ad = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a96945a6bb4a795b602d0b5c0ae5f91a = $(`<div id="html_a96945a6bb4a795b602d0b5c0ae5f91a" style="width: 100.0%; height: 100.0%;">Nembe - Age: 16</div>`)[0];
+                popup_ecf831ec8bcb11f860cdd0260547a9ad.setContent(html_a96945a6bb4a795b602d0b5c0ae5f91a);
+            
+        
+
+        circle_marker_3bb013b8a653cc1236354b381ba689e4.bindPopup(popup_ecf831ec8bcb11f860cdd0260547a9ad)
+        ;
+
+        
+    
+    
+            var circle_marker_d61325564de045833e0e738e58e3513d = L.circleMarker(
+                [4.32, 6.24],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_0eeedc84011caa8f4f9907f9bb574b62 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_722450b3923cd9adaf550813a900bf97 = $(`<div id="html_722450b3923cd9adaf550813a900bf97" style="width: 100.0%; height: 100.0%;">Brass - Age: 65</div>`)[0];
+                popup_0eeedc84011caa8f4f9907f9bb574b62.setContent(html_722450b3923cd9adaf550813a900bf97);
+            
+        
+
+        circle_marker_d61325564de045833e0e738e58e3513d.bindPopup(popup_0eeedc84011caa8f4f9907f9bb574b62)
+        ;
+
+        
+    
+    
+            var circle_marker_7d3e03465e5067f8c967fa804d1ec68a = L.circleMarker(
+                [4.8, 6.08],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_71c0cd39f9bdb06118eae510b1135674 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9e0e4191562cfee28411092673642313 = $(`<div id="html_9e0e4191562cfee28411092673642313" style="width: 100.0%; height: 100.0%;">Southern Ijaw - Age: 12</div>`)[0];
+                popup_71c0cd39f9bdb06118eae510b1135674.setContent(html_9e0e4191562cfee28411092673642313);
+            
+        
+
+        circle_marker_7d3e03465e5067f8c967fa804d1ec68a.bindPopup(popup_71c0cd39f9bdb06118eae510b1135674)
+        ;
+
+        
+    
+    
+            var circle_marker_c09040f9c10bfded65efd8d29fdb50ac = L.circleMarker(
+                [4.54, 6.4],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_cf9b244842bcd6b0f65c0028662eb728 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bd41a057b6ed746416afb81b3924fadc = $(`<div id="html_bd41a057b6ed746416afb81b3924fadc" style="width: 100.0%; height: 100.0%;">Nembe - Age: 64</div>`)[0];
+                popup_cf9b244842bcd6b0f65c0028662eb728.setContent(html_bd41a057b6ed746416afb81b3924fadc);
+            
+        
+
+        circle_marker_c09040f9c10bfded65efd8d29fdb50ac.bindPopup(popup_cf9b244842bcd6b0f65c0028662eb728)
+        ;
+
+        
+    
+    
+            var circle_marker_f4849826f0e220207bb6b55431313e85 = L.circleMarker(
+                [5.08, 6.31],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_be0cc7d36c2be9f7e55dccfead8b714a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a9ba27739536a532d282c91847e8effe = $(`<div id="html_a9ba27739536a532d282c91847e8effe" style="width: 100.0%; height: 100.0%;">Kolokuma/Opokuma - Age: 34</div>`)[0];
+                popup_be0cc7d36c2be9f7e55dccfead8b714a.setContent(html_a9ba27739536a532d282c91847e8effe);
+            
+        
+
+        circle_marker_f4849826f0e220207bb6b55431313e85.bindPopup(popup_be0cc7d36c2be9f7e55dccfead8b714a)
+        ;
+
+        
+    
+    
+            var circle_marker_dd8b53950390bd9bd32b67e994e60367 = L.circleMarker(
+                [4.99, 6.28],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_6b36ea413d83781dc8bd923780f5345e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_21791a91038e5b9f944acaa1e433a1ef = $(`<div id="html_21791a91038e5b9f944acaa1e433a1ef" style="width: 100.0%; height: 100.0%;">Ogbia - Age: 79</div>`)[0];
+                popup_6b36ea413d83781dc8bd923780f5345e.setContent(html_21791a91038e5b9f944acaa1e433a1ef);
+            
+        
+
+        circle_marker_dd8b53950390bd9bd32b67e994e60367.bindPopup(popup_6b36ea413d83781dc8bd923780f5345e)
+        ;
+
+        
+    
+    
+            var circle_marker_d030a1e961eccc9f5c65672803f45571 = L.circleMarker(
+                [4.92, 6.26],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_9e0614a2f60e25699e71224b42bd0ef2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7a9c4ff61ee32f491d1d9caa2766b46a = $(`<div id="html_7a9c4ff61ee32f491d1d9caa2766b46a" style="width: 100.0%; height: 100.0%;">Yenagoa - Age: 81</div>`)[0];
+                popup_9e0614a2f60e25699e71224b42bd0ef2.setContent(html_7a9c4ff61ee32f491d1d9caa2766b46a);
+            
+        
+
+        circle_marker_d030a1e961eccc9f5c65672803f45571.bindPopup(popup_9e0614a2f60e25699e71224b42bd0ef2)
+        ;
+
+        
+    
+    
+            var circle_marker_3d72d924352111cb9716ee7c6a7685b5 = L.circleMarker(
+                [5.04, 5.73],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_d7efb40fee768581d90475770c100766 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_358338a1a367f34c8d1acf485e80d282 = $(`<div id="html_358338a1a367f34c8d1acf485e80d282" style="width: 100.0%; height: 100.0%;">Ekeremor - Age: 20</div>`)[0];
+                popup_d7efb40fee768581d90475770c100766.setContent(html_358338a1a367f34c8d1acf485e80d282);
+            
+        
+
+        circle_marker_3d72d924352111cb9716ee7c6a7685b5.bindPopup(popup_d7efb40fee768581d90475770c100766)
+        ;
+
+        
+    
+    
+            var circle_marker_98d9cd316edcede5267263e19626952d = L.circleMarker(
+                [5.08, 6.31],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_535b47b44610078f294d1a0b56b06d63 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eeee6c97a487886d1bf45b4685b9663c = $(`<div id="html_eeee6c97a487886d1bf45b4685b9663c" style="width: 100.0%; height: 100.0%;">Kolokuma/Opokuma - Age: 75</div>`)[0];
+                popup_535b47b44610078f294d1a0b56b06d63.setContent(html_eeee6c97a487886d1bf45b4685b9663c);
+            
+        
+
+        circle_marker_98d9cd316edcede5267263e19626952d.bindPopup(popup_535b47b44610078f294d1a0b56b06d63)
+        ;
+
+        
+    
+    
+            var circle_marker_4efe7b5a9015f6b791dff7c2c5036159 = L.circleMarker(
+                [4.32, 6.24],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_b59a855173130f6167ffdd04435bf9ae = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_00f07e48a13d7bbc44c5d6db59772c01 = $(`<div id="html_00f07e48a13d7bbc44c5d6db59772c01" style="width: 100.0%; height: 100.0%;">Brass - Age: 2</div>`)[0];
+                popup_b59a855173130f6167ffdd04435bf9ae.setContent(html_00f07e48a13d7bbc44c5d6db59772c01);
+            
+        
+
+        circle_marker_4efe7b5a9015f6b791dff7c2c5036159.bindPopup(popup_b59a855173130f6167ffdd04435bf9ae)
+        ;
+
+        
+    
+    
+            var circle_marker_cd886aeccc3592dbfa5c3e132a975aa4 = L.circleMarker(
+                [4.92, 6.26],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_feb4b85a831ea9425a2f570f0f52bafe = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_896b5d9fe5cd27373a44d0cb9a93255f = $(`<div id="html_896b5d9fe5cd27373a44d0cb9a93255f" style="width: 100.0%; height: 100.0%;">Yenagoa - Age: 34</div>`)[0];
+                popup_feb4b85a831ea9425a2f570f0f52bafe.setContent(html_896b5d9fe5cd27373a44d0cb9a93255f);
+            
+        
+
+        circle_marker_cd886aeccc3592dbfa5c3e132a975aa4.bindPopup(popup_feb4b85a831ea9425a2f570f0f52bafe)
+        ;
+
+        
+    
+    
+            var circle_marker_175ca1f849bf5dd96d501b9b96f78b63 = L.circleMarker(
+                [4.8, 6.08],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_06650e5cc9944df09f6d94e3e50c21e5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1320557bfa05715f8275aa4e9fea19a4 = $(`<div id="html_1320557bfa05715f8275aa4e9fea19a4" style="width: 100.0%; height: 100.0%;">Southern Ijaw - Age: 1</div>`)[0];
+                popup_06650e5cc9944df09f6d94e3e50c21e5.setContent(html_1320557bfa05715f8275aa4e9fea19a4);
+            
+        
+
+        circle_marker_175ca1f849bf5dd96d501b9b96f78b63.bindPopup(popup_06650e5cc9944df09f6d94e3e50c21e5)
+        ;
+
+        
+    
+    
+            var circle_marker_3c802536c55094cd7ee9acf21d6f46f3 = L.circleMarker(
+                [5.04, 5.73],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_ff7fc432ca52c75ffbbb2a857ee457fb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6bc46637cc5b300a98a1037134266783 = $(`<div id="html_6bc46637cc5b300a98a1037134266783" style="width: 100.0%; height: 100.0%;">Ekeremor - Age: 76</div>`)[0];
+                popup_ff7fc432ca52c75ffbbb2a857ee457fb.setContent(html_6bc46637cc5b300a98a1037134266783);
+            
+        
+
+        circle_marker_3c802536c55094cd7ee9acf21d6f46f3.bindPopup(popup_ff7fc432ca52c75ffbbb2a857ee457fb)
+        ;
+
+        
+    
+    
+            var circle_marker_6f037d4f85a64658b63a13d80c197999 = L.circleMarker(
+                [4.99, 6.28],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_c28d16e711cb4b1fc18a08f98f7629e1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0f77f5217fd7d644fba96a14bb83a87b = $(`<div id="html_0f77f5217fd7d644fba96a14bb83a87b" style="width: 100.0%; height: 100.0%;">Ogbia - Age: 6</div>`)[0];
+                popup_c28d16e711cb4b1fc18a08f98f7629e1.setContent(html_0f77f5217fd7d644fba96a14bb83a87b);
+            
+        
+
+        circle_marker_6f037d4f85a64658b63a13d80c197999.bindPopup(popup_c28d16e711cb4b1fc18a08f98f7629e1)
+        ;
+
+        
+    
+    
+            var circle_marker_d46c13bd9d48f08f40bbcb3abbba9213 = L.circleMarker(
+                [4.92, 6.26],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_db1f7a95357ecf60a886f8d3425736ce = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d89ab88d089a67c81ae29187f1d3ec76 = $(`<div id="html_d89ab88d089a67c81ae29187f1d3ec76" style="width: 100.0%; height: 100.0%;">Yenagoa - Age: 37</div>`)[0];
+                popup_db1f7a95357ecf60a886f8d3425736ce.setContent(html_d89ab88d089a67c81ae29187f1d3ec76);
+            
+        
+
+        circle_marker_d46c13bd9d48f08f40bbcb3abbba9213.bindPopup(popup_db1f7a95357ecf60a886f8d3425736ce)
+        ;
+
+        
+    
+    
+            var circle_marker_2d4d1203866e40daa7cfd7e44eec211b = L.circleMarker(
+                [5.08, 6.31],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_56ca6d1a75761243ec98cd8111c06e25 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a56febb386adfb9578a633b7be2ba97e = $(`<div id="html_a56febb386adfb9578a633b7be2ba97e" style="width: 100.0%; height: 100.0%;">Kolokuma/Opokuma - Age: 1</div>`)[0];
+                popup_56ca6d1a75761243ec98cd8111c06e25.setContent(html_a56febb386adfb9578a633b7be2ba97e);
+            
+        
+
+        circle_marker_2d4d1203866e40daa7cfd7e44eec211b.bindPopup(popup_56ca6d1a75761243ec98cd8111c06e25)
+        ;
+
+        
+    
+    
+            var circle_marker_0429448cb9d45776e5b6fe5b89f3790a = L.circleMarker(
+                [5.04, 5.73],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_9c67b33454cac1af507a92c614a1d239 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a6e353851dd08d6f9825b4ba37ed8af7 = $(`<div id="html_a6e353851dd08d6f9825b4ba37ed8af7" style="width: 100.0%; height: 100.0%;">Ekeremor - Age: 31</div>`)[0];
+                popup_9c67b33454cac1af507a92c614a1d239.setContent(html_a6e353851dd08d6f9825b4ba37ed8af7);
+            
+        
+
+        circle_marker_0429448cb9d45776e5b6fe5b89f3790a.bindPopup(popup_9c67b33454cac1af507a92c614a1d239)
+        ;
+
+        
+    
+    
+            var circle_marker_6cd6cd9f9de11dbebc15784ab58d2500 = L.circleMarker(
+                [4.54, 6.4],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_fa3c30f9f16ad933e83fe8539d7081fb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e346c55f87cef53e18d720854c297f56 = $(`<div id="html_e346c55f87cef53e18d720854c297f56" style="width: 100.0%; height: 100.0%;">Nembe - Age: 65</div>`)[0];
+                popup_fa3c30f9f16ad933e83fe8539d7081fb.setContent(html_e346c55f87cef53e18d720854c297f56);
+            
+        
+
+        circle_marker_6cd6cd9f9de11dbebc15784ab58d2500.bindPopup(popup_fa3c30f9f16ad933e83fe8539d7081fb)
+        ;
+
+        
+    
+    
+            var circle_marker_62bd02566da9315f18d798f5ef302b59 = L.circleMarker(
+                [5.04, 5.73],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_441611f8e2c69e95863148f78a45eb08 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6c623e11c52d5a48d1bdb5e9633e0ce9 = $(`<div id="html_6c623e11c52d5a48d1bdb5e9633e0ce9" style="width: 100.0%; height: 100.0%;">Ekeremor - Age: 1</div>`)[0];
+                popup_441611f8e2c69e95863148f78a45eb08.setContent(html_6c623e11c52d5a48d1bdb5e9633e0ce9);
+            
+        
+
+        circle_marker_62bd02566da9315f18d798f5ef302b59.bindPopup(popup_441611f8e2c69e95863148f78a45eb08)
+        ;
+
+        
+    
+    
+            var circle_marker_08412f2f143859bd0dbaf9ce03ae48f6 = L.circleMarker(
+                [5.04, 5.73],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_22b4c5e9e66dc6397259745427813ede = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ffed6c0a058effa24cc4844c328c9af3 = $(`<div id="html_ffed6c0a058effa24cc4844c328c9af3" style="width: 100.0%; height: 100.0%;">Ekeremor - Age: 53</div>`)[0];
+                popup_22b4c5e9e66dc6397259745427813ede.setContent(html_ffed6c0a058effa24cc4844c328c9af3);
+            
+        
+
+        circle_marker_08412f2f143859bd0dbaf9ce03ae48f6.bindPopup(popup_22b4c5e9e66dc6397259745427813ede)
+        ;
+
+        
+    
+    
+            var circle_marker_44a743f439ee940896c95f38eb84191b = L.circleMarker(
+                [5.04, 5.73],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_42239ad7b12264645d80365aca4dda03 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_801ad339f0e5b1acdb5c4e9472c6f774 = $(`<div id="html_801ad339f0e5b1acdb5c4e9472c6f774" style="width: 100.0%; height: 100.0%;">Ekeremor - Age: 2</div>`)[0];
+                popup_42239ad7b12264645d80365aca4dda03.setContent(html_801ad339f0e5b1acdb5c4e9472c6f774);
+            
+        
+
+        circle_marker_44a743f439ee940896c95f38eb84191b.bindPopup(popup_42239ad7b12264645d80365aca4dda03)
+        ;
+
+        
+    
+    
+            var circle_marker_85fa54004272e8d29f7fb831350b274a = L.circleMarker(
+                [5.08, 6.31],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_6058685b1748b492b6ab6779cfb866f8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bbede3e6369e42cd9a3e6c747cf3a712 = $(`<div id="html_bbede3e6369e42cd9a3e6c747cf3a712" style="width: 100.0%; height: 100.0%;">Kolokuma/Opokuma - Age: 79</div>`)[0];
+                popup_6058685b1748b492b6ab6779cfb866f8.setContent(html_bbede3e6369e42cd9a3e6c747cf3a712);
+            
+        
+
+        circle_marker_85fa54004272e8d29f7fb831350b274a.bindPopup(popup_6058685b1748b492b6ab6779cfb866f8)
+        ;
+
+        
+    
+    
+            var circle_marker_f5dbdf57485d2fd49386ea31333b43d3 = L.circleMarker(
+                [4.92, 6.26],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_32fe01fbc6b760a40560eb139e76e9c7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_88b296ac733752c8830009b5c469bcc4 = $(`<div id="html_88b296ac733752c8830009b5c469bcc4" style="width: 100.0%; height: 100.0%;">Yenagoa - Age: 81</div>`)[0];
+                popup_32fe01fbc6b760a40560eb139e76e9c7.setContent(html_88b296ac733752c8830009b5c469bcc4);
+            
+        
+
+        circle_marker_f5dbdf57485d2fd49386ea31333b43d3.bindPopup(popup_32fe01fbc6b760a40560eb139e76e9c7)
+        ;
+
+        
+    
+    
+            var circle_marker_073a3e0dadc1c8f6b0bfc803320da54b = L.circleMarker(
+                [4.32, 6.24],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_5331ec1740b639f4ad24f4d05226db27 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d6e4dcb7d12141bb3e29a8fadc6359ae = $(`<div id="html_d6e4dcb7d12141bb3e29a8fadc6359ae" style="width: 100.0%; height: 100.0%;">Brass - Age: 2</div>`)[0];
+                popup_5331ec1740b639f4ad24f4d05226db27.setContent(html_d6e4dcb7d12141bb3e29a8fadc6359ae);
+            
+        
+
+        circle_marker_073a3e0dadc1c8f6b0bfc803320da54b.bindPopup(popup_5331ec1740b639f4ad24f4d05226db27)
+        ;
+
+        
+    
+    
+            var circle_marker_9970d13bb521baafc101f6efcd7f6a11 = L.circleMarker(
+                [5.04, 5.73],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_0a5541e6c089dc2e2b621c9994a6b32c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c7f08e686bf19a2a8f0e4e7a12fc9675 = $(`<div id="html_c7f08e686bf19a2a8f0e4e7a12fc9675" style="width: 100.0%; height: 100.0%;">Ekeremor - Age: 1</div>`)[0];
+                popup_0a5541e6c089dc2e2b621c9994a6b32c.setContent(html_c7f08e686bf19a2a8f0e4e7a12fc9675);
+            
+        
+
+        circle_marker_9970d13bb521baafc101f6efcd7f6a11.bindPopup(popup_0a5541e6c089dc2e2b621c9994a6b32c)
+        ;
+
+        
+    
+    
+            var circle_marker_e37cae1f9b0022f880c52f439a53dc53 = L.circleMarker(
+                [4.8, 6.08],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_79f0efd94de1d3e29a89c74ef7c26587 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f11b1e0b6a0aaf3d4eefcd12fc336292 = $(`<div id="html_f11b1e0b6a0aaf3d4eefcd12fc336292" style="width: 100.0%; height: 100.0%;">Southern Ijaw - Age: 87</div>`)[0];
+                popup_79f0efd94de1d3e29a89c74ef7c26587.setContent(html_f11b1e0b6a0aaf3d4eefcd12fc336292);
+            
+        
+
+        circle_marker_e37cae1f9b0022f880c52f439a53dc53.bindPopup(popup_79f0efd94de1d3e29a89c74ef7c26587)
+        ;
+
+        
+    
+    
+            var circle_marker_c2526d88600753dfa919575a47053c16 = L.circleMarker(
+                [4.8, 6.08],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_3f67981a10eb60ef71b7e0872acf5c1e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7a14c6cbd2cf830f5b53b70f129caeb3 = $(`<div id="html_7a14c6cbd2cf830f5b53b70f129caeb3" style="width: 100.0%; height: 100.0%;">Southern Ijaw - Age: 4</div>`)[0];
+                popup_3f67981a10eb60ef71b7e0872acf5c1e.setContent(html_7a14c6cbd2cf830f5b53b70f129caeb3);
+            
+        
+
+        circle_marker_c2526d88600753dfa919575a47053c16.bindPopup(popup_3f67981a10eb60ef71b7e0872acf5c1e)
+        ;
+
+        
+    
+    
+            var circle_marker_35c7efdcab17279d4ab6aef818e09c93 = L.circleMarker(
+                [4.54, 6.4],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_0aa93c793e8b3bdc6641b38ae9ca3ea5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3770f327209af29d4747d68c035875d5 = $(`<div id="html_3770f327209af29d4747d68c035875d5" style="width: 100.0%; height: 100.0%;">Nembe - Age: 43</div>`)[0];
+                popup_0aa93c793e8b3bdc6641b38ae9ca3ea5.setContent(html_3770f327209af29d4747d68c035875d5);
+            
+        
+
+        circle_marker_35c7efdcab17279d4ab6aef818e09c93.bindPopup(popup_0aa93c793e8b3bdc6641b38ae9ca3ea5)
+        ;
+
+        
+    
+    
+            var circle_marker_f320204bb8ed4a82dee881bc59294011 = L.circleMarker(
+                [4.92, 6.26],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_14239ef8b16d51c3e5c53aa3208ab3ec = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_951eabb03f172f6a4abf61002f1f0d53 = $(`<div id="html_951eabb03f172f6a4abf61002f1f0d53" style="width: 100.0%; height: 100.0%;">Yenagoa - Age: 1</div>`)[0];
+                popup_14239ef8b16d51c3e5c53aa3208ab3ec.setContent(html_951eabb03f172f6a4abf61002f1f0d53);
+            
+        
+
+        circle_marker_f320204bb8ed4a82dee881bc59294011.bindPopup(popup_14239ef8b16d51c3e5c53aa3208ab3ec)
+        ;
+
+        
+    
+    
+            var circle_marker_3cf0a4194e95b683d119823cc82170e2 = L.circleMarker(
+                [4.54, 6.4],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_6060c4e81c74859d37a203b9d6f7d1ea = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a4cd301a41a1752b783947c63c7e3d0a = $(`<div id="html_a4cd301a41a1752b783947c63c7e3d0a" style="width: 100.0%; height: 100.0%;">Nembe - Age: 42</div>`)[0];
+                popup_6060c4e81c74859d37a203b9d6f7d1ea.setContent(html_a4cd301a41a1752b783947c63c7e3d0a);
+            
+        
+
+        circle_marker_3cf0a4194e95b683d119823cc82170e2.bindPopup(popup_6060c4e81c74859d37a203b9d6f7d1ea)
+        ;
+
+        
+    
+    
+            var circle_marker_961ecf23d92166fe090628780350a562 = L.circleMarker(
+                [4.8, 6.08],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_7658910fd611960a8ecbffdcd31be463 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5754bedd919f326715a22b47706c399c = $(`<div id="html_5754bedd919f326715a22b47706c399c" style="width: 100.0%; height: 100.0%;">Southern Ijaw - Age: 87</div>`)[0];
+                popup_7658910fd611960a8ecbffdcd31be463.setContent(html_5754bedd919f326715a22b47706c399c);
+            
+        
+
+        circle_marker_961ecf23d92166fe090628780350a562.bindPopup(popup_7658910fd611960a8ecbffdcd31be463)
+        ;
+
+        
+    
+    
+            var circle_marker_f5df415e0642d414914609bf7fba331f = L.circleMarker(
+                [4.54, 6.4],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_7b626d41a5362a8175983ea99f917d66 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_daa7a8b3153cdc4bf91bed403a01b5f7 = $(`<div id="html_daa7a8b3153cdc4bf91bed403a01b5f7" style="width: 100.0%; height: 100.0%;">Nembe - Age: 61</div>`)[0];
+                popup_7b626d41a5362a8175983ea99f917d66.setContent(html_daa7a8b3153cdc4bf91bed403a01b5f7);
+            
+        
+
+        circle_marker_f5df415e0642d414914609bf7fba331f.bindPopup(popup_7b626d41a5362a8175983ea99f917d66)
+        ;
+
+        
+    
+    
+            var circle_marker_ec9b4f2c8752d5a94204cbd493371c9b = L.circleMarker(
+                [4.8, 6.08],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_f130db53d9769e9f5e7e658c683df140 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_05adcdd6368a13213d70ff0709d05ef1 = $(`<div id="html_05adcdd6368a13213d70ff0709d05ef1" style="width: 100.0%; height: 100.0%;">Southern Ijaw - Age: 46</div>`)[0];
+                popup_f130db53d9769e9f5e7e658c683df140.setContent(html_05adcdd6368a13213d70ff0709d05ef1);
+            
+        
+
+        circle_marker_ec9b4f2c8752d5a94204cbd493371c9b.bindPopup(popup_f130db53d9769e9f5e7e658c683df140)
+        ;
+
+        
+    
+    
+            var circle_marker_4a999cbdecb38c1c9e46bb97a9e67fa5 = L.circleMarker(
+                [5.04, 5.73],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_45bb1c000583e1af490c785b1c8374dc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_86c2cf1cff5ebc6b09d8a18e7806246c = $(`<div id="html_86c2cf1cff5ebc6b09d8a18e7806246c" style="width: 100.0%; height: 100.0%;">Ekeremor - Age: 88</div>`)[0];
+                popup_45bb1c000583e1af490c785b1c8374dc.setContent(html_86c2cf1cff5ebc6b09d8a18e7806246c);
+            
+        
+
+        circle_marker_4a999cbdecb38c1c9e46bb97a9e67fa5.bindPopup(popup_45bb1c000583e1af490c785b1c8374dc)
+        ;
+
+        
+    
+    
+            var circle_marker_70615708569e44e736253f0d6f8fe0a4 = L.circleMarker(
+                [4.99, 6.28],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_46f6e6ad46c16b55a14f3001461f3e3f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a002f81d1f91ed61965b8003cb48920b = $(`<div id="html_a002f81d1f91ed61965b8003cb48920b" style="width: 100.0%; height: 100.0%;">Ogbia - Age: 0</div>`)[0];
+                popup_46f6e6ad46c16b55a14f3001461f3e3f.setContent(html_a002f81d1f91ed61965b8003cb48920b);
+            
+        
+
+        circle_marker_70615708569e44e736253f0d6f8fe0a4.bindPopup(popup_46f6e6ad46c16b55a14f3001461f3e3f)
+        ;
+
+        
+    
+    
+            var circle_marker_07923d3c12c410e9834e56c8b43c26b2 = L.circleMarker(
+                [5.08, 6.31],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_8a2873895aa950a98b9149ab573bfa3a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_26272a4a8b7207451083bb50f11b35d1 = $(`<div id="html_26272a4a8b7207451083bb50f11b35d1" style="width: 100.0%; height: 100.0%;">Kolokuma/Opokuma - Age: 71</div>`)[0];
+                popup_8a2873895aa950a98b9149ab573bfa3a.setContent(html_26272a4a8b7207451083bb50f11b35d1);
+            
+        
+
+        circle_marker_07923d3c12c410e9834e56c8b43c26b2.bindPopup(popup_8a2873895aa950a98b9149ab573bfa3a)
+        ;
+
+        
+    
+    
+            var circle_marker_5350befb9f3eb9e280116bafd3709dfd = L.circleMarker(
+                [4.92, 6.26],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_c225b404687797099920ab7231470aab = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1d25763c9a8aa6c7b73bd115ea8bc631 = $(`<div id="html_1d25763c9a8aa6c7b73bd115ea8bc631" style="width: 100.0%; height: 100.0%;">Yenagoa - Age: 4</div>`)[0];
+                popup_c225b404687797099920ab7231470aab.setContent(html_1d25763c9a8aa6c7b73bd115ea8bc631);
+            
+        
+
+        circle_marker_5350befb9f3eb9e280116bafd3709dfd.bindPopup(popup_c225b404687797099920ab7231470aab)
+        ;
+
+        
+    
+    
+            var circle_marker_94cc2a56cfd1bf40d092ba7e728ab312 = L.circleMarker(
+                [5.16, 6.19],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_669216ba5f87c60927b05d2e178e9ab5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b0a6182c314dc31695b69a4582a0a8a1 = $(`<div id="html_b0a6182c314dc31695b69a4582a0a8a1" style="width: 100.0%; height: 100.0%;">Sagbama - Age: 45</div>`)[0];
+                popup_669216ba5f87c60927b05d2e178e9ab5.setContent(html_b0a6182c314dc31695b69a4582a0a8a1);
+            
+        
+
+        circle_marker_94cc2a56cfd1bf40d092ba7e728ab312.bindPopup(popup_669216ba5f87c60927b05d2e178e9ab5)
+        ;
+
+        
+    
+    
+            var circle_marker_088d867ebe7af80035882e3e441c4f76 = L.circleMarker(
+                [4.99, 6.28],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_d7b478f933ac0a6969ddd2c5e7b65382 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e555c1537b3f29be7249569f2fdb0e51 = $(`<div id="html_e555c1537b3f29be7249569f2fdb0e51" style="width: 100.0%; height: 100.0%;">Ogbia - Age: 3</div>`)[0];
+                popup_d7b478f933ac0a6969ddd2c5e7b65382.setContent(html_e555c1537b3f29be7249569f2fdb0e51);
+            
+        
+
+        circle_marker_088d867ebe7af80035882e3e441c4f76.bindPopup(popup_d7b478f933ac0a6969ddd2c5e7b65382)
+        ;
+
+        
+    
+    
+            var circle_marker_c390c1cc7d64b94810ee1e7b168a1615 = L.circleMarker(
+                [5.16, 6.19],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_0876d9b5d113fefe5bf269cd1641fea6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_21c70789fc0c5546df8a9c7d457f736f = $(`<div id="html_21c70789fc0c5546df8a9c7d457f736f" style="width: 100.0%; height: 100.0%;">Sagbama - Age: 70</div>`)[0];
+                popup_0876d9b5d113fefe5bf269cd1641fea6.setContent(html_21c70789fc0c5546df8a9c7d457f736f);
+            
+        
+
+        circle_marker_c390c1cc7d64b94810ee1e7b168a1615.bindPopup(popup_0876d9b5d113fefe5bf269cd1641fea6)
+        ;
+
+        
+    
+    
+            var circle_marker_20f9de42bd357c6d10b5ae514f565b1e = L.circleMarker(
+                [5.08, 6.31],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_01488aeb2c0415b9b53fced16afd224d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1a069cd18081d70aaae4a820aed4023e = $(`<div id="html_1a069cd18081d70aaae4a820aed4023e" style="width: 100.0%; height: 100.0%;">Kolokuma/Opokuma - Age: 87</div>`)[0];
+                popup_01488aeb2c0415b9b53fced16afd224d.setContent(html_1a069cd18081d70aaae4a820aed4023e);
+            
+        
+
+        circle_marker_20f9de42bd357c6d10b5ae514f565b1e.bindPopup(popup_01488aeb2c0415b9b53fced16afd224d)
+        ;
+
+        
+    
+    
+            var circle_marker_b26c204804f430b7bfbb0a4b4e2f8db6 = L.circleMarker(
+                [4.92, 6.26],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_30de29b8c7ad7cd95800cc2a09523137 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d668d72d1be88724fc5da69245e3801a = $(`<div id="html_d668d72d1be88724fc5da69245e3801a" style="width: 100.0%; height: 100.0%;">Yenagoa - Age: 86</div>`)[0];
+                popup_30de29b8c7ad7cd95800cc2a09523137.setContent(html_d668d72d1be88724fc5da69245e3801a);
+            
+        
+
+        circle_marker_b26c204804f430b7bfbb0a4b4e2f8db6.bindPopup(popup_30de29b8c7ad7cd95800cc2a09523137)
+        ;
+
+        
+    
+    
+            var circle_marker_54bed725fa4261a064c414e02f1542f9 = L.circleMarker(
+                [4.54, 6.4],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_bf02f55e50dd5cee9d89b7381dd3a57b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0fd7149d549655de3e671a5b7fdf9f9d = $(`<div id="html_0fd7149d549655de3e671a5b7fdf9f9d" style="width: 100.0%; height: 100.0%;">Nembe - Age: 80</div>`)[0];
+                popup_bf02f55e50dd5cee9d89b7381dd3a57b.setContent(html_0fd7149d549655de3e671a5b7fdf9f9d);
+            
+        
+
+        circle_marker_54bed725fa4261a064c414e02f1542f9.bindPopup(popup_bf02f55e50dd5cee9d89b7381dd3a57b)
+        ;
+
+        
+    
+    
+            var circle_marker_a7be50cdb137bdd4aed08c2f2448f4fc = L.circleMarker(
+                [4.54, 6.4],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_870aa66aef725d9aa43274f892330700 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_153a454b8eb3b60d14d0061efceed72c = $(`<div id="html_153a454b8eb3b60d14d0061efceed72c" style="width: 100.0%; height: 100.0%;">Nembe - Age: 45</div>`)[0];
+                popup_870aa66aef725d9aa43274f892330700.setContent(html_153a454b8eb3b60d14d0061efceed72c);
+            
+        
+
+        circle_marker_a7be50cdb137bdd4aed08c2f2448f4fc.bindPopup(popup_870aa66aef725d9aa43274f892330700)
+        ;
+
+        
+    
+    
+            var circle_marker_a15609dcf0bb53e6134fb316598f0aeb = L.circleMarker(
+                [5.16, 6.19],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_fc16df2ff2d16339215de3dbb37dc93b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e82d5572cff57943afbbced44cad0b18 = $(`<div id="html_e82d5572cff57943afbbced44cad0b18" style="width: 100.0%; height: 100.0%;">Sagbama - Age: 2</div>`)[0];
+                popup_fc16df2ff2d16339215de3dbb37dc93b.setContent(html_e82d5572cff57943afbbced44cad0b18);
+            
+        
+
+        circle_marker_a15609dcf0bb53e6134fb316598f0aeb.bindPopup(popup_fc16df2ff2d16339215de3dbb37dc93b)
+        ;
+
+        
+    
+    
+            var circle_marker_a0a72fd2dee8b1d312ed75b9355671ae = L.circleMarker(
+                [4.8, 6.08],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_cab956cc0f93844b2bb834834f100542 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c7ca5da883f576a33dcac719c5260cab = $(`<div id="html_c7ca5da883f576a33dcac719c5260cab" style="width: 100.0%; height: 100.0%;">Southern Ijaw - Age: 3</div>`)[0];
+                popup_cab956cc0f93844b2bb834834f100542.setContent(html_c7ca5da883f576a33dcac719c5260cab);
+            
+        
+
+        circle_marker_a0a72fd2dee8b1d312ed75b9355671ae.bindPopup(popup_cab956cc0f93844b2bb834834f100542)
+        ;
+
+        
+    
+    
+            var circle_marker_dc17b37c7beb2e784f2b91f2114fe33e = L.circleMarker(
+                [5.04, 5.73],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_7c0cd0465421eced40ecde9ec3bfea52 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0b364082a64f0b435029d74b41da8e53 = $(`<div id="html_0b364082a64f0b435029d74b41da8e53" style="width: 100.0%; height: 100.0%;">Ekeremor - Age: 61</div>`)[0];
+                popup_7c0cd0465421eced40ecde9ec3bfea52.setContent(html_0b364082a64f0b435029d74b41da8e53);
+            
+        
+
+        circle_marker_dc17b37c7beb2e784f2b91f2114fe33e.bindPopup(popup_7c0cd0465421eced40ecde9ec3bfea52)
+        ;
+
+        
+    
+    
+            var circle_marker_01e342703d790eb4ad4cb45ba0cffedd = L.circleMarker(
+                [4.32, 6.24],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_83161d97739b72c01ed5458cd86a5e47 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d1c45f75cbfe0125498dee5aaaf7878a = $(`<div id="html_d1c45f75cbfe0125498dee5aaaf7878a" style="width: 100.0%; height: 100.0%;">Brass - Age: 54</div>`)[0];
+                popup_83161d97739b72c01ed5458cd86a5e47.setContent(html_d1c45f75cbfe0125498dee5aaaf7878a);
+            
+        
+
+        circle_marker_01e342703d790eb4ad4cb45ba0cffedd.bindPopup(popup_83161d97739b72c01ed5458cd86a5e47)
+        ;
+
+        
+    
+    
+            var circle_marker_423fb6212eb4026b01322f968402b405 = L.circleMarker(
+                [5.04, 5.73],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_225f357b5b685a2d06eb94bc672cb280 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eae33db5aa87c06bae2d8fbf2a53677b = $(`<div id="html_eae33db5aa87c06bae2d8fbf2a53677b" style="width: 100.0%; height: 100.0%;">Ekeremor - Age: 4</div>`)[0];
+                popup_225f357b5b685a2d06eb94bc672cb280.setContent(html_eae33db5aa87c06bae2d8fbf2a53677b);
+            
+        
+
+        circle_marker_423fb6212eb4026b01322f968402b405.bindPopup(popup_225f357b5b685a2d06eb94bc672cb280)
+        ;
+
+        
+    
+    
+            var circle_marker_a84e834af460d2b6f63f7e71f47af3a5 = L.circleMarker(
+                [4.32, 6.24],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_cf01d5a07cc4f6269be996e53b3f09bf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4f30da95f10e9dff4a89746d219d2444 = $(`<div id="html_4f30da95f10e9dff4a89746d219d2444" style="width: 100.0%; height: 100.0%;">Brass - Age: 85</div>`)[0];
+                popup_cf01d5a07cc4f6269be996e53b3f09bf.setContent(html_4f30da95f10e9dff4a89746d219d2444);
+            
+        
+
+        circle_marker_a84e834af460d2b6f63f7e71f47af3a5.bindPopup(popup_cf01d5a07cc4f6269be996e53b3f09bf)
+        ;
+
+        
+    
+    
+            var circle_marker_b451509c87b6d35c73a91649b47d02ec = L.circleMarker(
+                [4.32, 6.24],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_59662c2af0d04f24caf30849b6c5b4ba = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5a365c7fb09e069d29ea288ac079f1b9 = $(`<div id="html_5a365c7fb09e069d29ea288ac079f1b9" style="width: 100.0%; height: 100.0%;">Brass - Age: 2</div>`)[0];
+                popup_59662c2af0d04f24caf30849b6c5b4ba.setContent(html_5a365c7fb09e069d29ea288ac079f1b9);
+            
+        
+
+        circle_marker_b451509c87b6d35c73a91649b47d02ec.bindPopup(popup_59662c2af0d04f24caf30849b6c5b4ba)
+        ;
+
+        
+    
+    
+            var circle_marker_38c15e4f9d458106c3317f2cd24383cb = L.circleMarker(
+                [5.16, 6.19],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_5d5fe6f3ee963ee0db105f9388a8885a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1b2d31344de1248444fda99cc59e141f = $(`<div id="html_1b2d31344de1248444fda99cc59e141f" style="width: 100.0%; height: 100.0%;">Sagbama - Age: 87</div>`)[0];
+                popup_5d5fe6f3ee963ee0db105f9388a8885a.setContent(html_1b2d31344de1248444fda99cc59e141f);
+            
+        
+
+        circle_marker_38c15e4f9d458106c3317f2cd24383cb.bindPopup(popup_5d5fe6f3ee963ee0db105f9388a8885a)
+        ;
+
+        
+    
+    
+            var circle_marker_84dd3ddb2709228d698ad3b9de2810b5 = L.circleMarker(
+                [4.99, 6.28],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_6665e6afc8fe0bd0fcbdd06ae48d5a05 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cfc058bf3fe7534158305149aea2d9ca = $(`<div id="html_cfc058bf3fe7534158305149aea2d9ca" style="width: 100.0%; height: 100.0%;">Ogbia - Age: 0</div>`)[0];
+                popup_6665e6afc8fe0bd0fcbdd06ae48d5a05.setContent(html_cfc058bf3fe7534158305149aea2d9ca);
+            
+        
+
+        circle_marker_84dd3ddb2709228d698ad3b9de2810b5.bindPopup(popup_6665e6afc8fe0bd0fcbdd06ae48d5a05)
+        ;
+
+        
+    
+    
+            var circle_marker_271c445c79ae3c4159deb6d0d66c949d = L.circleMarker(
+                [4.54, 6.4],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_48ae2f827a2e73b138a7b44a3508ea96 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fd05a2a76ebbd668cac528cef2649b35 = $(`<div id="html_fd05a2a76ebbd668cac528cef2649b35" style="width: 100.0%; height: 100.0%;">Nembe - Age: 74</div>`)[0];
+                popup_48ae2f827a2e73b138a7b44a3508ea96.setContent(html_fd05a2a76ebbd668cac528cef2649b35);
+            
+        
+
+        circle_marker_271c445c79ae3c4159deb6d0d66c949d.bindPopup(popup_48ae2f827a2e73b138a7b44a3508ea96)
+        ;
+
+        
+    
+    
+            var circle_marker_70f6930926e2b90ac227de2f7b189a67 = L.circleMarker(
+                [5.04, 5.73],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_b69e719b56fb6b0e471e22d1fef15e13 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_63c42c7e1ada2b01f3d200b1cd98313e = $(`<div id="html_63c42c7e1ada2b01f3d200b1cd98313e" style="width: 100.0%; height: 100.0%;">Ekeremor - Age: 85</div>`)[0];
+                popup_b69e719b56fb6b0e471e22d1fef15e13.setContent(html_63c42c7e1ada2b01f3d200b1cd98313e);
+            
+        
+
+        circle_marker_70f6930926e2b90ac227de2f7b189a67.bindPopup(popup_b69e719b56fb6b0e471e22d1fef15e13)
+        ;
+
+        
+    
+    
+            var circle_marker_8850519ddbd6d2efaba1e354ba13ec0e = L.circleMarker(
+                [4.8, 6.08],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_cbf5a28654a3f429a961834e94f8dcb2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7dd9860bbdce9889e5f995b3968b1efd = $(`<div id="html_7dd9860bbdce9889e5f995b3968b1efd" style="width: 100.0%; height: 100.0%;">Southern Ijaw - Age: 25</div>`)[0];
+                popup_cbf5a28654a3f429a961834e94f8dcb2.setContent(html_7dd9860bbdce9889e5f995b3968b1efd);
+            
+        
+
+        circle_marker_8850519ddbd6d2efaba1e354ba13ec0e.bindPopup(popup_cbf5a28654a3f429a961834e94f8dcb2)
+        ;
+
+        
+    
+    
+            var circle_marker_0844488dcbf203895bf973027fd0bbe6 = L.circleMarker(
+                [4.99, 6.28],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_19db00d8ee28ac0b90f54cfdbbcf81af = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d1a5f7d68ff327075129536361d556b4 = $(`<div id="html_d1a5f7d68ff327075129536361d556b4" style="width: 100.0%; height: 100.0%;">Ogbia - Age: 28</div>`)[0];
+                popup_19db00d8ee28ac0b90f54cfdbbcf81af.setContent(html_d1a5f7d68ff327075129536361d556b4);
+            
+        
+
+        circle_marker_0844488dcbf203895bf973027fd0bbe6.bindPopup(popup_19db00d8ee28ac0b90f54cfdbbcf81af)
+        ;
+
+        
+    
+    
+            var circle_marker_5847b1f1b22fe8462ac4c9818c50e998 = L.circleMarker(
+                [4.99, 6.28],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_8dc33abe4bb57f9ab43d9f97ab59c735 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_697b14393dfded0924e39ed1b48648b5 = $(`<div id="html_697b14393dfded0924e39ed1b48648b5" style="width: 100.0%; height: 100.0%;">Ogbia - Age: 65</div>`)[0];
+                popup_8dc33abe4bb57f9ab43d9f97ab59c735.setContent(html_697b14393dfded0924e39ed1b48648b5);
+            
+        
+
+        circle_marker_5847b1f1b22fe8462ac4c9818c50e998.bindPopup(popup_8dc33abe4bb57f9ab43d9f97ab59c735)
+        ;
+
+        
+    
+    
+            var circle_marker_dc77f78e01fff48fa37dfb58562dbf4b = L.circleMarker(
+                [4.54, 6.4],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_b6828d7076bf9e0d32771dd74b3cc3d9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2a6c77962f7c18b1b2f5349916862f2d = $(`<div id="html_2a6c77962f7c18b1b2f5349916862f2d" style="width: 100.0%; height: 100.0%;">Nembe - Age: 2</div>`)[0];
+                popup_b6828d7076bf9e0d32771dd74b3cc3d9.setContent(html_2a6c77962f7c18b1b2f5349916862f2d);
+            
+        
+
+        circle_marker_dc77f78e01fff48fa37dfb58562dbf4b.bindPopup(popup_b6828d7076bf9e0d32771dd74b3cc3d9)
+        ;
+
+        
+    
+    
+            var circle_marker_2eef5d5524ab42557ea617f612e8f240 = L.circleMarker(
+                [4.54, 6.4],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_efc96e51cef1eb4727f2bf0607cb7629 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_122aa384c764066e4453720a0932f209 = $(`<div id="html_122aa384c764066e4453720a0932f209" style="width: 100.0%; height: 100.0%;">Nembe - Age: 3</div>`)[0];
+                popup_efc96e51cef1eb4727f2bf0607cb7629.setContent(html_122aa384c764066e4453720a0932f209);
+            
+        
+
+        circle_marker_2eef5d5524ab42557ea617f612e8f240.bindPopup(popup_efc96e51cef1eb4727f2bf0607cb7629)
+        ;
+
+        
+    
+    
+            var circle_marker_e4d449401e8ffda39db3c28a7a5f9349 = L.circleMarker(
+                [4.92, 6.26],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_61f9a92bc4709ab07d4ec6743ba8e48f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3a800c9d526edab732b77b00ef66f97f = $(`<div id="html_3a800c9d526edab732b77b00ef66f97f" style="width: 100.0%; height: 100.0%;">Yenagoa - Age: 41</div>`)[0];
+                popup_61f9a92bc4709ab07d4ec6743ba8e48f.setContent(html_3a800c9d526edab732b77b00ef66f97f);
+            
+        
+
+        circle_marker_e4d449401e8ffda39db3c28a7a5f9349.bindPopup(popup_61f9a92bc4709ab07d4ec6743ba8e48f)
+        ;
+
+        
+    
+    
+            var circle_marker_d71f2bf86be311399b2f246e8c53e1b2 = L.circleMarker(
+                [4.99, 6.28],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_a966ffe7c236d1dd40641e453f90097d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e038f9b84c05eb8894c4329ebcaae869 = $(`<div id="html_e038f9b84c05eb8894c4329ebcaae869" style="width: 100.0%; height: 100.0%;">Ogbia - Age: 38</div>`)[0];
+                popup_a966ffe7c236d1dd40641e453f90097d.setContent(html_e038f9b84c05eb8894c4329ebcaae869);
+            
+        
+
+        circle_marker_d71f2bf86be311399b2f246e8c53e1b2.bindPopup(popup_a966ffe7c236d1dd40641e453f90097d)
+        ;
+
+        
+    
+    
+            var circle_marker_fad26091cb6d133c17047bf5f029f9e4 = L.circleMarker(
+                [5.16, 6.19],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_f3eafa520fd0b12b92d730568823ccf9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6176546302a5040933303edd394d025a = $(`<div id="html_6176546302a5040933303edd394d025a" style="width: 100.0%; height: 100.0%;">Sagbama - Age: 90</div>`)[0];
+                popup_f3eafa520fd0b12b92d730568823ccf9.setContent(html_6176546302a5040933303edd394d025a);
+            
+        
+
+        circle_marker_fad26091cb6d133c17047bf5f029f9e4.bindPopup(popup_f3eafa520fd0b12b92d730568823ccf9)
+        ;
+
+        
+    
+    
+            var circle_marker_68d455fd65f02e46b5f3d159bcde75cf = L.circleMarker(
+                [5.04, 5.73],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_c14916df19eee806f6f5594c71272d8e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_32250b0f9c272ca88ded2b79599a37c0 = $(`<div id="html_32250b0f9c272ca88ded2b79599a37c0" style="width: 100.0%; height: 100.0%;">Ekeremor - Age: 85</div>`)[0];
+                popup_c14916df19eee806f6f5594c71272d8e.setContent(html_32250b0f9c272ca88ded2b79599a37c0);
+            
+        
+
+        circle_marker_68d455fd65f02e46b5f3d159bcde75cf.bindPopup(popup_c14916df19eee806f6f5594c71272d8e)
+        ;
+
+        
+    
+    
+            var circle_marker_b34bf2b8f7d458d316813a8e563a8c09 = L.circleMarker(
+                [4.32, 6.24],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_40fa9347192949aa5fbac609a1fce036 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b91168ac26ff7401dda18b0b0c6493f5 = $(`<div id="html_b91168ac26ff7401dda18b0b0c6493f5" style="width: 100.0%; height: 100.0%;">Brass - Age: 16</div>`)[0];
+                popup_40fa9347192949aa5fbac609a1fce036.setContent(html_b91168ac26ff7401dda18b0b0c6493f5);
+            
+        
+
+        circle_marker_b34bf2b8f7d458d316813a8e563a8c09.bindPopup(popup_40fa9347192949aa5fbac609a1fce036)
+        ;
+
+        
+    
+    
+            var circle_marker_e92da689657d055949e2b4a0ebbc7f2f = L.circleMarker(
+                [4.32, 6.24],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_00e8da7a28955a30c340b59e2ea99cdb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3d05ac3b02faa42a0ab4caee5caae22f = $(`<div id="html_3d05ac3b02faa42a0ab4caee5caae22f" style="width: 100.0%; height: 100.0%;">Brass - Age: 62</div>`)[0];
+                popup_00e8da7a28955a30c340b59e2ea99cdb.setContent(html_3d05ac3b02faa42a0ab4caee5caae22f);
+            
+        
+
+        circle_marker_e92da689657d055949e2b4a0ebbc7f2f.bindPopup(popup_00e8da7a28955a30c340b59e2ea99cdb)
+        ;
+
+        
+    
+    
+            var circle_marker_66451f447f3c8f4068a9af78459518d5 = L.circleMarker(
+                [4.54, 6.4],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_8ced84733efa126ff1d460ca53a16694 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bded3db69acc37cedda49f4063a007eb = $(`<div id="html_bded3db69acc37cedda49f4063a007eb" style="width: 100.0%; height: 100.0%;">Nembe - Age: 65</div>`)[0];
+                popup_8ced84733efa126ff1d460ca53a16694.setContent(html_bded3db69acc37cedda49f4063a007eb);
+            
+        
+
+        circle_marker_66451f447f3c8f4068a9af78459518d5.bindPopup(popup_8ced84733efa126ff1d460ca53a16694)
+        ;
+
+        
+    
+    
+            var circle_marker_8b160934148fe910d84c3da58baa6583 = L.circleMarker(
+                [4.32, 6.24],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_d6a9d88ac58cf8125313b51939d1388e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2f95151e23bcb8d058479946c46fd60c = $(`<div id="html_2f95151e23bcb8d058479946c46fd60c" style="width: 100.0%; height: 100.0%;">Brass - Age: 64</div>`)[0];
+                popup_d6a9d88ac58cf8125313b51939d1388e.setContent(html_2f95151e23bcb8d058479946c46fd60c);
+            
+        
+
+        circle_marker_8b160934148fe910d84c3da58baa6583.bindPopup(popup_d6a9d88ac58cf8125313b51939d1388e)
+        ;
+
+        
+    
+    
+            var circle_marker_3bfa22d16f7d3f93835aecc420dae26e = L.circleMarker(
+                [5.16, 6.19],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_c77198d5ef5a91718098fdf142653335 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d93a14a68c6b998ddd3c4a9a50dbe3bd = $(`<div id="html_d93a14a68c6b998ddd3c4a9a50dbe3bd" style="width: 100.0%; height: 100.0%;">Sagbama - Age: 61</div>`)[0];
+                popup_c77198d5ef5a91718098fdf142653335.setContent(html_d93a14a68c6b998ddd3c4a9a50dbe3bd);
+            
+        
+
+        circle_marker_3bfa22d16f7d3f93835aecc420dae26e.bindPopup(popup_c77198d5ef5a91718098fdf142653335)
+        ;
+
+        
+    
+    
+            var circle_marker_6a5079d8e59946198b6310217f6435f1 = L.circleMarker(
+                [4.8, 6.08],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_d387d3eaf0a7dd43cea01e784bde721a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_15f3e10c3161ff188dc4a4887e06fc10 = $(`<div id="html_15f3e10c3161ff188dc4a4887e06fc10" style="width: 100.0%; height: 100.0%;">Southern Ijaw - Age: 82</div>`)[0];
+                popup_d387d3eaf0a7dd43cea01e784bde721a.setContent(html_15f3e10c3161ff188dc4a4887e06fc10);
+            
+        
+
+        circle_marker_6a5079d8e59946198b6310217f6435f1.bindPopup(popup_d387d3eaf0a7dd43cea01e784bde721a)
+        ;
+
+        
+    
+    
+            var circle_marker_6c31ea2f9300790cc0087ec560c1542f = L.circleMarker(
+                [4.54, 6.4],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_419958dec6d5b8bf1c448e41cdbb8ba5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9ed2866b429a718c7f2e7a1c2b3e551c = $(`<div id="html_9ed2866b429a718c7f2e7a1c2b3e551c" style="width: 100.0%; height: 100.0%;">Nembe - Age: 73</div>`)[0];
+                popup_419958dec6d5b8bf1c448e41cdbb8ba5.setContent(html_9ed2866b429a718c7f2e7a1c2b3e551c);
+            
+        
+
+        circle_marker_6c31ea2f9300790cc0087ec560c1542f.bindPopup(popup_419958dec6d5b8bf1c448e41cdbb8ba5)
+        ;
+
+        
+    
+    
+            var circle_marker_918a0f04deffe416e058911dac745de4 = L.circleMarker(
+                [4.8, 6.08],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_bbbbf0e6fb7a1ce1c5ae4b0006f6e6cc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_889ec33eb0ccfd93aaccdd2f30ad6fcd = $(`<div id="html_889ec33eb0ccfd93aaccdd2f30ad6fcd" style="width: 100.0%; height: 100.0%;">Southern Ijaw - Age: 58</div>`)[0];
+                popup_bbbbf0e6fb7a1ce1c5ae4b0006f6e6cc.setContent(html_889ec33eb0ccfd93aaccdd2f30ad6fcd);
+            
+        
+
+        circle_marker_918a0f04deffe416e058911dac745de4.bindPopup(popup_bbbbf0e6fb7a1ce1c5ae4b0006f6e6cc)
+        ;
+
+        
+    
+    
+            var circle_marker_f3c7ab69cbea21b63d5fbe900b775002 = L.circleMarker(
+                [5.16, 6.19],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_3f971601be597f72cdb2fe31f46eebcb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_57bc958125544945e8d7f576add5b808 = $(`<div id="html_57bc958125544945e8d7f576add5b808" style="width: 100.0%; height: 100.0%;">Sagbama - Age: 12</div>`)[0];
+                popup_3f971601be597f72cdb2fe31f46eebcb.setContent(html_57bc958125544945e8d7f576add5b808);
+            
+        
+
+        circle_marker_f3c7ab69cbea21b63d5fbe900b775002.bindPopup(popup_3f971601be597f72cdb2fe31f46eebcb)
+        ;
+
+        
+    
+    
+            var circle_marker_8d8d95c3a185967fd2fa33e4940939fa = L.circleMarker(
+                [4.92, 6.26],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_2e58847b285772e043b945226ac1f282 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_db5ef072e08507f026a3df925aebef8c = $(`<div id="html_db5ef072e08507f026a3df925aebef8c" style="width: 100.0%; height: 100.0%;">Yenagoa - Age: 1</div>`)[0];
+                popup_2e58847b285772e043b945226ac1f282.setContent(html_db5ef072e08507f026a3df925aebef8c);
+            
+        
+
+        circle_marker_8d8d95c3a185967fd2fa33e4940939fa.bindPopup(popup_2e58847b285772e043b945226ac1f282)
+        ;
+
+        
+    
+    
+            var circle_marker_23f935381220789485c834c00902bdbc = L.circleMarker(
+                [4.8, 6.08],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_7ef0514077f3f530c00f7f5fd12ba0b1);
+        
+    
+        var popup_6a9c5fda3a40d99c6849b9002ce5604d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7641e58402967f1583cba9fd44187387 = $(`<div id="html_7641e58402967f1583cba9fd44187387" style="width: 100.0%; height: 100.0%;">Southern Ijaw - Age: 0</div>`)[0];
+                popup_6a9c5fda3a40d99c6849b9002ce5604d.setContent(html_7641e58402967f1583cba9fd44187387);
+            
+        
+
+        circle_marker_23f935381220789485c834c00902bdbc.bindPopup(popup_6a9c5fda3a40d99c6849b9002ce5604d)
+        ;
+
+        
+    
+</script>
+</html>

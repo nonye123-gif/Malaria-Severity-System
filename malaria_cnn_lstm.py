@@ -1,0 +1,489 @@
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+import seaborn as sns
+import joblib
+import os
+import warnings
+from sklearn.model_selection import train_test_split
+from sklearn.preprocessing import StandardScaler, LabelEncoder, OneHotEncoder
+from sklearn.metrics import classification_report, confusion_matrix, roc_curve, auc, precision_recall_curve
+from sklearn.utils.class_weight import compute_class_weight
+from sklearn.compose import ColumnTransformer
+from imblearn.over_sampling import SMOTE
+# --- Deep Learning and XAI Imports ---
+import tensorflow as tf
+from tensorflow.keras.models import Sequential
+from tensorflow.keras.layers import Dense, LSTM, Dropout, Conv1D, MaxPooling1D, Flatten
+from tensorflow.keras.callbacks import EarlyStopping
+import shap
+
+# Set random seeds for reproducibility
+np.random.seed(42)
+tf.random.set_seed(42)
+warnings.filterwarnings('ignore')
+
+# Define folder paths
+VISUALIZATION_FOLDER = 'stacked_charts_cnn_lstm'
+MODEL_FOLDER = 'model_folder_cnn_lstm'
+
+# Create folders if they don't exist
+os.makedirs(VISUALIZATION_FOLDER, exist_ok=True)
+os.makedirs(MODEL_FOLDER, exist_ok=True)
+
+# Enhanced date parsing function (KEPT AS IS)
+def safe_parse_date(date_str):
+    try:
+        if pd.isna(date_str): return pd.NaT
+        if isinstance(date_str, (int, float)): 
+            base_date = pd.Timestamp('1899-12-30')
+            return base_date + pd.Timedelta(days=date_str)
+        if isinstance(date_str, str):
+            date_str = date_str.replace('<br>', '-').replace('--', '-').strip()
+            for fmt in ('%Y-%m-%d', '%d/%m/%Y', '%m/%d/%Y', '%Y/%m/%d', '%d-%m-%Y', '%m-%d-%Y'):
+                try: return pd.to_datetime(date_str, format=fmt, errors='raise')
+                except: continue
+        return pd.to_datetime(date_str, errors='coerce')
+    except: return pd.NaT
+
+# Load and preprocess data (KEPT AS IS)
+def load_and_preprocess_data(file_path):
+    df = pd.read_csv(file_path)
+    print("Dataset Info:")
+    print(f"Shape: {df.shape}")
+    
+    if 'Severity' not in df.columns:
+        raise ValueError("The 'Severity' column is missing.")
+    
+    df['Severity'] = df['Severity'].replace('Mild', 'Low')
+
+    print("\nProcessing dates...")
+    df['Date'] = df['Date'].apply(safe_parse_date)
+    mode_date = df['Date'].mode()[0] if not df['Date'].mode().empty else pd.to_datetime('2023-01-01')
+    df['Date'] = df['Date'].fillna(mode_date)
+
+    df['Year'] = df['Date'].dt.year
+    df['Month'] = df['Date'].dt.month
+    df['Day'] = df['Date'].dt.day
+    df['Day_of_year'] = df['Date'].dt.dayofyear
+    df['Week_of_year'] = df['Date'].dt.isocalendar().week.astype(int)
+    
+    # Visualization kept minimal for cleaner output
+    plt.figure(figsize=(12, 6))
+    df['Year'].value_counts().sort_index().plot(kind='bar')
+    plt.title('Case Distribution by Year')
+    plt.savefig(os.path.join(VISUALIZATION_FOLDER, 'year_distribution.png'))
+    plt.close()
+    
+    print("\nHandling missing values...")
+    for col in df.columns:
+        if df[col].isnull().any():
+            if df[col].dtype == 'object':
+                mode_val = df[col].mode()[0]
+                df[col] = df[col].fillna(mode_val)
+            else:
+                median_val = df[col].median()
+                df[col] = df[col].fillna(median_val)
+    
+    # Create drug features (KEPT AS IS)
+    drugs = ['Artemether', 'Lumefantrine', 'Quinine', 'Fansidar', 'Mefloquine', 
+             'Doxycycline', 'Primaquine', 'Chlorproguanil', 'Amodiaquine']
+    
+    for drug in drugs:
+        df[drug] = df['Drugs Administered'].str.contains(drug, case=False, na=False).astype(int)
+    
+    df['Age_BodyTemp_Interaction'] = df['Age'] * df['Body Temp (°C)']
+
+    # Data Leakage Prevention 
+    leakage_features = ['Outcome', 'Drugs Administered', 'High_Risk_Age', 'Hyperpyrexia', 'Symptom_Score']
+    df_processed = df.drop(columns=leakage_features, errors='ignore')
+
+    # Define features for preprocessing
+    categorical_features = ['Gender', 'Genotype', 'Blood Group', 'LGA', 'Season', 'Diagnosis'] 
+    numerical_features = ['Age', 'Body Temp (°C)', 'Latitude', 'Longitude', 
+                          'Rainfall (mm)', 'Climate Temp (°C)', 
+                          'Year', 'Month', 'Day', 'Day_of_year', 'Week_of_year',
+                          'Age_BodyTemp_Interaction']
+    
+    feature_cols_for_model = categorical_features + numerical_features + drugs 
+
+    # Create a robust preprocessor
+    preprocessor = ColumnTransformer(
+        transformers=[
+            ('num', StandardScaler(), numerical_features),
+            ('cat', OneHotEncoder(handle_unknown='ignore'), categorical_features),
+            ('drugs_pass', 'passthrough', drugs) 
+        ],
+        remainder='drop' 
+    )
+    
+    # Apply preprocessing
+    X_sparse = preprocessor.fit_transform(df_processed[feature_cols_for_model])
+    X = X_sparse.toarray() if hasattr(X_sparse, 'toarray') else X_sparse # Convert to dense array
+    
+    severity_encoder = LabelEncoder()
+    df_processed['Severity_encoded'] = severity_encoder.fit_transform(df_processed['Severity'])
+    y_labels = df_processed['Severity_encoded'] 
+    
+    # One-hot encode targets for CNN-LSTM
+    y = tf.keras.utils.to_categorical(y_labels)
+
+    # Calculate class weights 
+    class_weights_array = compute_class_weight('balanced', classes=np.unique(y_labels), y=y_labels)
+    class_weight_dict = dict(enumerate(class_weights_array))
+    print(f"\nClass weights: {class_weight_dict}")
+
+    # Get feature names after one-hot encoding
+    num_feature_names = numerical_features
+    cat_feature_names = preprocessor.named_transformers_['cat'].get_feature_names_out(categorical_features)
+    drug_feature_names_processed = drugs 
+    
+    feature_names = np.concatenate([
+        np.array(num_feature_names, dtype=str),
+        cat_feature_names.astype(str),
+        np.array(drug_feature_names_processed, dtype=str)
+    ])
+    
+    # Visualize class distribution before SMOTE
+    plt.figure(figsize=(8, 6))
+    sns.countplot(x=df_processed['Severity'], order=severity_encoder.classes_)
+    plt.title('Severity Distribution Before SMOTE')
+    plt.savefig(os.path.join(VISUALIZATION_FOLDER, 'severity_distribution_before_smote.png'))
+    plt.close()
+    
+    return X, y, y_labels, feature_names, class_weight_dict, preprocessor, severity_encoder
+
+# --- Deep Learning Model ---
+def build_cnn_lstm_model(input_shape, num_classes):
+    """Builds a 1D CNN-LSTM model for tabular data."""
+    model = Sequential([
+        # CNN layer to capture local patterns across features
+        Conv1D(filters=64, kernel_size=3, activation='relu', input_shape=input_shape),
+        MaxPooling1D(pool_size=2),
+        Dropout(0.3),
+        
+        # LSTM layer to learn dependencies across the downsampled feature vector
+        LSTM(100, return_sequences=False),
+        Dropout(0.3),
+        
+        # Output layer
+        Dense(num_classes, activation='softmax')
+    ])
+    
+    model.compile(optimizer='adam', 
+                  loss='categorical_crossentropy', 
+                  metrics=['accuracy'])
+    return model
+
+def train_cnn_lstm_model(X_train, y_train, class_weight_dict):
+    input_dim = X_train.shape[1]
+    num_classes = y_train.shape[1]
+    
+    # Reshape data for CNN-LSTM: (samples, timesteps, features)
+    # Here, timesteps = input_dim, features = 1 (treating each feature as a single step)
+    # Or, more commonly for tabular data, (samples, features, 1)
+    X_train_reshaped = X_train[..., np.newaxis] 
+    input_shape = (input_dim, 1) # (features, 1)
+    
+    model = build_cnn_lstm_model(input_shape, num_classes)
+    
+    # Split data for early stopping validation
+    X_train_part, X_val, y_train_part, y_val = train_test_split(
+        X_train_reshaped, y_train, test_size=0.1, random_state=42, stratify=y_train
+    )
+    
+    early_stopping = EarlyStopping(monitor='val_loss', patience=15, restore_best_weights=True)
+    
+    # Train the model
+    history = model.fit(
+        X_train_part, y_train_part,
+        epochs=100,
+        batch_size=32,
+        class_weight=class_weight_dict,
+        validation_data=(X_val, y_val),
+        callbacks=[early_stopping],
+        verbose=1
+    )
+    
+    # Save training plot
+    plt.figure(figsize=(10, 5))
+    plt.plot(history.history['loss'], label='Train Loss')
+    plt.plot(history.history['val_loss'], label='Validation Loss')
+    plt.title('Model Loss')
+    plt.xlabel('Epoch')
+    plt.ylabel('Loss')
+    plt.legend()
+    plt.savefig(os.path.join(VISUALIZATION_FOLDER, 'cnn_lstm_training_loss.png'))
+    plt.close()
+    
+    return model
+
+# Plot confusion matrix (ADAPTED)
+def plot_confusion_matrix(y_true, y_pred, classes, model_type="CNN-LSTM"):
+    cm = confusion_matrix(y_true, y_pred)
+    plt.figure(figsize=(10, 8))
+    sns.heatmap(cm, annot=True, fmt='d', cmap='Blues', 
+                xticklabels=classes, yticklabels=classes)
+    plt.title(f'Confusion Matrix ({model_type})')
+    plt.xlabel('Predicted')
+    plt.ylabel('True')
+    plt.tight_layout()
+    plt.savefig(os.path.join(VISUALIZATION_FOLDER, 'confusion_matrix_cnn_lstm.png'))
+    plt.close()
+    print("Visualization saved: confusion_matrix_cnn_lstm.png")
+    
+# Plot ROC curves (KEPT AS IS)
+def plot_roc_curves(y_test_one_hot, y_score, classes):
+    plt.figure(figsize=(10, 8))
+    fpr = dict()
+    tpr = dict()
+    roc_auc = dict()
+    n_classes = len(classes)
+    
+    for i in range(n_classes):
+        fpr[i], tpr[i], _ = roc_curve(y_test_one_hot[:, i], y_score[:, i])
+        roc_auc[i] = auc(fpr[i], tpr[i])
+    
+    colors = ['blue', 'red', 'green']
+    for i, color in zip(range(n_classes), colors):
+        plt.plot(fpr[i], tpr[i], color=color, lw=2,
+                 label=f'{classes[i]} (AUC = {roc_auc[i]:.2f})')
+    
+    plt.plot([0, 1], [0, 1], 'k--', lw=2)
+    plt.xlim([0.0, 1.0])
+    plt.ylim([0.0, 1.05])
+    plt.xlabel('False Positive Rate')
+    plt.ylabel('True Positive Rate')
+    plt.title('Multi-class ROC Curves (CNN-LSTM)')
+    plt.legend(loc="lower right")
+    plt.tight_layout()
+    plt.savefig(os.path.join(VISUALIZATION_FOLDER, 'roc_curves_cnn_lstm.png'))
+    plt.close()
+    print("Visualization saved: roc_curves_cnn_lstm.png")
+
+# Plot Precision-Recall curves (KEPT AS IS)
+def plot_pr_curves(y_test_one_hot, y_score, classes):
+    plt.figure(figsize=(10, 8))
+    precision = dict()
+    recall = dict()
+    average_precision = dict()
+    n_classes = len(classes)
+    
+    for i in range(n_classes):
+        precision[i], recall[i], _ = precision_recall_curve(y_test_one_hot[:, i], y_score[:, i])
+        average_precision[i] = auc(recall[i], precision[i])
+    
+    colors = ['blue', 'red', 'green']
+    for i, color in zip(range(n_classes), colors):
+        plt.plot(recall[i], precision[i], color=color, lw=2,
+                 label=f'{classes[i]} (AP = {average_precision[i]:.2f})')
+    
+    plt.xlabel('Recall')
+    plt.ylabel('Precision')
+    plt.title('Precision-Recall Curves (CNN-LSTM)')
+    plt.legend(loc="best")
+    plt.tight_layout()
+    plt.savefig(os.path.join(VISUALIZATION_FOLDER, 'pr_curves_cnn_lstm.png'))
+    plt.close()
+    print("Visualization saved: pr_curves_cnn_lstm.png")
+
+# Evaluate model (ADAPTED for Deep Learning)
+def evaluate_model(model, X_test, y_test_one_hot, y_test_labels, severity_classes, model_type="CNN-LSTM"):
+    # Reshape X_test for the model
+    X_test_reshaped = X_test[..., np.newaxis]
+    
+    # Predict probabilities and classes
+    y_pred_proba = model.predict(X_test_reshaped)
+    y_pred_classes = np.argmax(y_pred_proba, axis=1)
+    
+    print(f"\nClassification Report ({model_type}):")
+    print(classification_report(y_test_labels, y_pred_classes, 
+                                target_names=severity_classes))
+    
+    plot_confusion_matrix(y_test_labels, y_pred_classes, severity_classes, model_type)
+    plot_roc_curves(y_test_one_hot, y_pred_proba, severity_classes)
+    plot_pr_curves(y_test_one_hot, y_pred_proba, severity_classes)
+
+# --- XAI (SHAP) Analysis ---
+
+# Assume VISUALIZATION_FOLDER, model, severity_encoder, etc. are globally defined
+
+def explain_predictions_shap(model, X_test, feature_names, severity_encoder):
+    """
+    Computes and plots SHAP values using KernelExplainer, forcing explanation
+    per class to avoid dimension mismatch errors.
+    """
+    print("\n--- Generating SHAP Explanations (XAI) using KernelExplainer (Class-Specific) ---")
+    
+    # Define folder path (re-defined here for clarity, assuming it's global)
+    VISUALIZATION_FOLDER = 'stacked_charts_cnn_lstm'
+    
+    X_test_2d = X_test # X_test is already 2D (samples, features)
+
+    # Use a small, representative subset of the test data as the background dataset
+    background_indices = np.random.choice(X_test_2d.shape[0], 20, replace=False)
+    background_data = X_test_2d[background_indices]
+    
+    # Use a small random sample for computing the actual SHAP values
+    sample_indices = np.random.choice(X_test_2d.shape[0], 50, replace=False)
+    X_sample_for_shap = X_test_2d[sample_indices]
+
+    # --- 1. Compute SHAP Values for ALL Classes (required for summary plot) ---
+    # The primary wrapper returns probabilities for all 3 classes (3D model output)
+    def multi_output_wrapper(data):
+        return model.predict(data[..., np.newaxis])
+
+    print("Computing SHAP values for 50 samples (Summary Plot)...")
+    multi_explainer = shap.KernelExplainer(
+        multi_output_wrapper, 
+        background_data 
+    )
+    
+    # shap_values_list is a list of 3 arrays: [Array(50, 51), Array(50, 51), Array(50, 51)]
+    # Use l1_reg="aic" for slightly optimized KernelExplainer performance
+    shap_values_list = multi_explainer.shap_values(X_sample_for_shap, l1_reg="aic")
+    
+    
+    # --- 2. Plot SHAP summary (Global Feature Importance) ---
+    
+    # CRITICAL FIX: Combine the list of SHAP arrays into one 3D array for plotting.
+    # This forces the structure expected by the summary_plot function: (n_classes, n_samples, n_features)
+    try:
+        shap_values_combined = np.stack(shap_values_list, axis=0)
+        
+        # Use the combined array for the Summary Plot
+        shap.summary_plot(
+            shap_values_combined, 
+            X_sample_for_shap, 
+            feature_names=feature_names, 
+            class_names=severity_encoder.classes_, 
+            show=False
+        )
+        plt.title('SHAP Multi-Class Summary Plot (Global Feature Importance)')
+        plt.tight_layout()
+        plt.savefig(os.path.join(VISUALIZATION_FOLDER, 'shap_summary_plot.png'))
+        plt.close()
+        print("Visualization saved: shap_summary_plot.png")
+        
+    except ValueError as e:
+        # This block executes if stacking fails (though it shouldn't now)
+        print(f"FATAL: Failed to stack SHAP values for summary plot: {e}")
+        print("Summary plot skipped.")
+        
+    
+    # --- 3. Compute and Plot Force Plot (Local Explanation) ---
+    sample_index = 0
+    X_single_sample_2d = X_test_2d[sample_index:sample_index+1]
+    
+    # Get the predicted class index using the multi-output wrapper
+    predicted_proba = multi_output_wrapper(X_single_sample_2d)
+    class_index = np.argmax(predicted_proba)
+    predicted_class_name = severity_encoder.classes_[class_index]
+    
+    print(f"\nSHAP Force Plot for Sample {sample_index} (Predicted Class: {predicted_class_name})")
+    
+    # Define a single-output wrapper for the PREDICTED CLASS only
+    def single_output_wrapper(data):
+        # Returns only the probability for the predicted class
+        return model.predict(data[..., np.newaxis])[:, class_index]
+    
+    # Initialize a new explainer specific to the predicted class
+    single_explainer = shap.KernelExplainer(
+        single_output_wrapper, 
+        background_data 
+    )
+
+    # Compute SHAP values for the single instance using the single-output explainer
+    # shap_values_instance is now a single array of shape (1, features)
+    shap_values_instance = single_explainer.shap_values(X_single_sample_2d)
+    
+    # The output is a single array of shape (1, features). Use squeeze() to flatten to 1D.
+    shap_values_for_plot = shap_values_instance.squeeze()
+    
+    # Get the expected value (base value) from the single explainer
+    expected_value = single_explainer.expected_value
+    
+    # Plotting requires the single SHAP array and the input vector
+    shap.force_plot(
+        expected_value, 
+        shap_values_for_plot, 
+        X_test_2d[sample_index], 
+        feature_names=feature_names,
+        matplotlib=True,
+        show=False
+    )
+    plt.title(f'SHAP Force Plot for Sample {sample_index} ({predicted_class_name})')
+    plt.tight_layout()
+    plt.savefig(os.path.join(VISUALIZATION_FOLDER, 'shap_force_plot_sample.png'))
+    plt.close()
+    print("Visualization saved: shap_force_plot_sample.png")
+
+    print("SHAP analysis complete.")
+    
+# Main execution
+if __name__ == "__main__":
+    print("Starting malaria severity prediction pipeline (CNN-LSTM Classifier with SHAP)...")
+    print("="*60)
+    
+    X, y, y_labels, feature_names, class_weight_dict, preprocessor, severity_encoder = \
+        None, None, None, None, None, None, None
+
+    try:
+        print("\nLoading and preprocessing data...")
+        # NOTE: You must have 'complete_malaria_dataset_3000.csv' in the 'model_folder' directory
+        X, y, y_labels, feature_names, class_weight_dict, preprocessor, severity_encoder = load_and_preprocess_data(
+            'complete_malaria_dataset_3000.csv')
+        
+        print(f"Data shape after preprocessing (2D): {X.shape}")
+    except Exception as e:
+        print(f"Error during data loading: {e}")
+        import traceback
+        traceback.print_exc()
+        print("\nProgram terminated due to errors during data loading.")
+        exit()
+
+    print("\nSplitting data...")
+    X_train, X_test, y_train, y_test, y_train_labels, y_test_labels = train_test_split(
+        X, y, y_labels, test_size=0.2, random_state=42, stratify=y_labels
+    )
+    print(f"Train shape: {X_train.shape}, Test shape: {X_test.shape}")
+
+    print("\nApplying SMOTE to training data...")
+    # NOTE: SMOTE is applied to 2D data (X_train) and 1D labels (y_train_labels)
+    # We will need to re-one-hot-encode the labels after SMOTE
+    sm = SMOTE(random_state=42) 
+    X_train_res, y_train_res_labels = sm.fit_resample(X_train, y_train_labels)
+    
+    # Re-one-hot encode the resampled labels
+    y_train_res = tf.keras.utils.to_categorical(y_train_res_labels)
+    
+    print(f"Train shape after SMOTE: {X_train_res.shape}, {y_train_res.shape}")
+
+    # Visualize class distribution after SMOTE
+    plt.figure(figsize=(8, 6))
+    sns.countplot(x=severity_encoder.inverse_transform(y_train_res_labels), 
+                  order=severity_encoder.classes_)
+    plt.title('Severity Distribution After SMOTE')
+    plt.savefig(os.path.join(VISUALIZATION_FOLDER, 'severity_distribution_after_smote.png'))
+    plt.close()
+    print("Visualization saved: severity_distribution_after_smote.png")
+
+    # --- Build and Train CNN-LSTM Model ---
+    print("\n--- Building and Training CNN-LSTM Model ---")
+    cnn_lstm_model = train_cnn_lstm_model(X_train_res, y_train_res, class_weight_dict)
+    print("CNN-LSTM training complete.")
+    
+    print("\nEvaluating the CNN-LSTM model...")
+    severity_classes = severity_encoder.classes_
+    evaluate_model(cnn_lstm_model, X_test, y_test, y_test_labels, severity_classes, model_type="CNN-LSTM") 
+
+    # --- XAI Integration ---
+    explain_predictions_shap(cnn_lstm_model, X_test, feature_names, severity_encoder)
+
+    # Save the model
+    cnn_lstm_model.save(os.path.join(MODEL_FOLDER, 'malaria_severity_cnn_lstm_model.keras'))
+    joblib.dump(preprocessor, os.path.join(MODEL_FOLDER, 'preprocessor.joblib'))
+    joblib.dump(severity_encoder, os.path.join(MODEL_FOLDER, 'severity_encoder.joblib'))
+    print(f"\nSaved CNN-LSTM model, preprocessor, and encoder to '{MODEL_FOLDER}'")
+    
+    print("\nPipeline completed successfully!")

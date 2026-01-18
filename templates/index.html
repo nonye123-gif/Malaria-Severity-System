@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malaria Severity AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #f7f9fb; }
+    </style>
+</head>
+<body class="p-4 md:p-8 min-h-screen">
+
+    <div class="max-w-7xl mx-auto bg-white shadow-2xl rounded-2xl overflow-hidden">
+        <header class="bg-indigo-600 text-white p-6 md:p-8">
+            <h1 class="text-3xl font-extrabold">Malaria Severity Predictor</h1>
+            <p class="mt-1 text-indigo-200">9 Drugs • GPS • SHAP XAI</p>
+        </header>
+
+        <div class="p-6 md:p-8 grid grid-cols-1 lg:grid-cols-3 gap-8">
+            
+            <!-- Form -->
+            <div class="lg:col-span-1">
+                <h2 class="text-xl font-bold mb-4 text-gray-800 border-b pb-2">Patient Input</h2>
+                <form id="predictionForm" class="space-y-6">
+                    
+                    <!-- Core Inputs with LABELS -->
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-1">Age</label>
+                            <input type="number" name="age" value="35" required class="w-full p-3 border rounded-lg">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-1">Body Temp (°C)</label>
+                            <input type="number" name="body_temp" value="39.0" step="0.1" required class="w-full p-3 border rounded-lg">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-1">Latitude</label>
+                            <input type="number" name="latitude" value="6.52" step="0.01" required class="w-full p-3 border rounded-lg">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-1">Longitude</label>
+                            <input type="number" name="longitude" value="3.38" step="0.01" required class="w-full p-3 border rounded-lg">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-1">Rainfall (mm)</label>
+                            <input type="number" name="rainfall" value="200" required class="w-full p-3 border rounded-lg">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-1">Climate Temp (°C)</label>
+                            <input type="number" name="climate_temp" value="30" required class="w-full p-3 border rounded-lg">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-bold text-gray-700 mb-1">Date of Diagnosis</label>
+                        <input type="date" name="date" value="2025-11-03" required class="w-full p-3 border rounded-lg">
+                    </div>
+
+                    <!-- Categoricals with LABELS -->
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-1">Gender</label>
+                            <select name="gender" required class="w-full p-3 border rounded-lg">
+                                <option>Male</option><option selected>Female</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-1">Genotype</label>
+                            <select name="genotype" required class="w-full p-3 border rounded-lg">
+                                <option>AA</option><option selected>AS</option><option>SS</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-1">Blood Group</label>
+                            <select name="blood_group" required class="w-full p-3 border rounded-lg">
+                                <option>A+</option><option>A-</option><option>B+</option><option>B-</option>
+                                <option>AB+</option><option>AB-</option><option selected>O+</option><option>O-</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-1">LGA</label>
+                            <input type="text" name="lga" value="Ikeja" required class="w-full p-3 border rounded-lg">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-1">Season</label>
+                            <select name="season" required class="w-full p-3 border rounded-lg">
+                                <option selected>Rainy</option><option>Dry</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-gray-700 mb-1">Diagnosis</label>
+                            <select name="diagnosis" required class="w-full p-3 border rounded-lg">
+                                <option selected>Positive</option><option>Negative</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- 9 DRUGS with LABELS -->
+                    <div class="pt-4 border-t">
+                        <p class="font-bold text-gray-800 mb-3">Drugs Administered (check all used)</p>
+                        <div class="grid grid-cols-3 gap-3 text-sm">
+                            <label class="flex items-center space-x-2">
+                                <input type="checkbox" name="Artemether" checked class="rounded">
+                                <span>Artemether</span>
+                            </label>
+                            <label class="flex items-center space-x-2">
+                                <input type="checkbox" name="Lumefantrine" checked class="rounded">
+                                <span>Lumefantrine</span>
+                            </label>
+                            <label class="flex items-center space-x-2">
+                                <input type="checkbox" name="Quinine" class="rounded">
+                                <span>Quinine</span>
+                            </label>
+                            <label class="flex items-center space-x-2">
+                                <input type="checkbox" name="Fansidar" class="rounded">
+                                <span>Fansidar</span>
+                            </label>
+                            <label class="flex items-center space-x-2">
+                                <input type="checkbox" name="Mefloquine" class="rounded">
+                                <span>Mefloquine</span>
+                            </label>
+                            <label class="flex items-center space-x-2">
+                                <input type="checkbox" name="Doxycycline" class="rounded">
+                                <span>Doxycycline</span>
+                            </label>
+                            <label class="flex items-center space-x-2">
+                                <input type="checkbox" name="Primaquine" class="rounded">
+                                <span>Primaquine</span>
+                            </label>
+                            <label class="flex items-center space-x-2">
+                                <input type="checkbox" name="Chlorproguanil" class="rounded">
+                                <span>Chlorproguanil</span>
+                            </label>
+                            <label class="flex items-center space-x-2">
+                                <input type="checkbox" name="Amodiaquine" class="rounded">
+                                <span>Amodiaquine</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="w-full bg-green-600 text-white font-bold py-3 rounded-lg hover:bg-green-700 transition">
+                        Predict + Explain (SHAP)
+                    </button>
+                    <p id="loading" class="text-center text-indigo-600 font-medium hidden">Running AI model...</p>
+                </form>
+            </div>
+
+            <!-- Results -->
+            <div class="lg:col-span-2">
+                <h2 class="text-xl font-bold mb-4 text-gray-800 border-b pb-2">AI Result</h2>
+                <div id="result" class="p-6 bg-indigo-50 rounded-xl border border-indigo-200 hidden mb-6">
+                    <h3 class="text-2xl font-bold text-indigo-800">Predicted Severity: <span id="severity"></span></h3>
+                    <div id="probs" class="mt-4 space-y-2 text-lg"></div>
+                </div>
+                <div id="shap" class="hidden">
+                    <h3 class="text-lg font-bold mb-3 text-gray-700">Why This Prediction?</h3>
+                    <div class="bg-gray-50 p-4 rounded-xl border">
+                        <p><strong>Base:</strong> <span id="base" class="font-mono"></span></p>
+                        <p><strong>Final:</strong> <span id="final" class="font-mono text-green-600"></span></p>
+                        <div id="shap-bars" class="mt-4 space-y-3"></div>
+                    </div>
+                </div>
+                <div id="error" class="p-4 bg-red-100 text-red-700 rounded-lg hidden"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const form = document.getElementById('predictionForm');
+        const result = document.getElementById('result');
+        const shap = document.getElementById('shap');
+        const severity = document.getElementById('severity');
+        const probs = document.getElementById('probs');
+        const base = document.getElementById('base');
+        const final = document.getElementById('final');
+        const bars = document.getElementById('shap-bars');
+        const error = document.getElementById('error');
+        const loading = document.getElementById('loading');
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const data = new FormData(form);
+            result.classList.add('hidden');
+            shap.classList.add('hidden');
+            error.classList.add('hidden');
+            loading.classList.remove('hidden');
+
+            try {
+                const res = await fetch('/predict', { method: 'POST', body: data });
+                const json = await res.json();
+                if (!json.success) throw new Error(json.error);
+
+                severity.textContent = json.severity;
+                probs.innerHTML = Object.entries(json.probabilities)
+                    .map(([k, v]) => `<div><strong>${k}:</strong> <span class="font-mono text-green-600">${v}</span></div>`).join('');
+                result.classList.remove('hidden');
+
+                const { features, base_value, final_fx } = json.shap;
+                base.textContent = base_value.toFixed(3);
+                final.textContent = final_fx.toFixed(3);
+                bars.innerHTML = '';
+                const max = Math.max(...features.map(f => Math.abs(f.shap)), 0.01);
+                features.forEach(f => {
+                    const w = (Math.abs(f.shap) / max) * 100;
+                    const color = f.shap > 0 ? 'bg-pink-500' : 'bg-sky-500';
+                    bars.innerHTML += `
+                        <div class="flex items-center text-sm">
+                            <div class="w-32 truncate font-medium">${f.feature}</div>
+                            <div class="flex-1 mx-2 h-8 bg-gray-200 rounded-full overflow-hidden relative">
+                                <div class="${color} h-full transition-all duration-700" style="width: ${w}%">
+                                    <span class="absolute inset-0 flex items-center justify-center text-white text-xs font-bold">
+                                        ${f.shap > 0 ? '+' : ''}${f.shap.toFixed(3)}
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="w-16 text-right text-xs">${f.value}</div>
+                        </div>`;
+                });
+                shap.classList.remove('hidden');
+
+            } catch (err) {
+                error.textContent = `Error: ${err.message}`;
+                error.classList.remove('hidden');
+            } finally {
+                loading.classList.add('hidden');
+            }
+        });
+    </script>
+</body>
+</html>

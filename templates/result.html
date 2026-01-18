@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediction Result</title>
+    <style>
+        /* Aesthetic Styling */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 30px;
+            background-color: #fff;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #007bff;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .severity-display {
+            padding: 20px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        .severity-low { background-color: #d4edda; color: #155724; border: 1px solid #c3e6cb;}
+        .severity-moderate { background-color: #fff3cd; color: #856404; border: 1px solid #ffeeba;}
+        .severity-high { background-color: #f8d7da; color: #721c24; border: 1px solid #f5c6cb;}
+        
+        .severity-display h2 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        .severity-display p {
+            margin: 5px 0 0;
+            font-size: 1.2em;
+        }
+        
+        h3 {
+            border-bottom: 1px solid #e9ecef;
+            padding-bottom: 10px;
+            color: #333;
+            margin-top: 30px;
+        }
+        .prob-list {
+            list-style: none;
+            padding: 0;
+        }
+        .prob-list li {
+            background-color: #e9ecef;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .back-button {
+            display: block;
+            width: 200px;
+            margin: 30px auto 0;
+            text-align: center;
+            padding: 10px;
+            background-color: #6c757d;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            transition: background-color 0.3s;
+        }
+        .back-button:hover {
+            background-color: #5a6268;
+        }
+        .error-message {
+            background-color: #f8d7da; 
+            color: #721c24; 
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #f5c6cb;
+        }
+        .patient-data table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        .patient-data th, .patient-data td {
+            border: 1px solid #dee2e6;
+            padding: 10px;
+            text-align: left;
+        }
+        .patient-data th {
+            background-color: #f8f9fa;
+            width: 35%;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Prediction Result</h1>
+        
+        {% if error %}
+            <div class="error-message">
+                <h2>Prediction Failed</h2>
+                <p>{{ error }}</p>
+            </div>
+        {% else %}
+            {% set severity_class = 'severity-' + severity.lower() %}
+            <div class="severity-display {{ severity_class }}">
+                <p>The Predicted Malaria Severity is:</p>
+                <h2>{{ severity | upper }}</h2>
+            </div>
+
+            <h3>Probability Breakdown</h3>
+            <ul class="prob-list">
+                {% for level, prob in probabilities.items() %}
+                <li>
+                    <strong>{{ level | upper }}</strong>
+                    <span>{{ "{:.2%}".format(prob) }}</span>
+                </li>
+                {% endfor %}
+            </ul>
+
+            <h3>Input Patient Data</h3>
+            <div class="patient-data">
+                <table>
+                    {% for key, value in patient_data.items() %}
+                    <tr>
+                        <th>{{ key }}</th>
+                        <td>{{ value }}</td>
+                    </tr>
+                    {% endfor %}
+                </table>
+            </div>
+
+        {% endif %}
+
+        <a href="/" class="back-button">Go Back to Input</a>
+    </div>
+</body>
+</html>

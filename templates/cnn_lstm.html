@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python to UML Diagram Generator</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom scrollbar for text areas */
+        textarea::-webkit-scrollbar { width: 8px; }
+        textarea::-webkit-scrollbar-track { background: #f1f1f1; border-radius: 10px; }
+        textarea::-webkit-scrollbar-thumb { background: #888; border-radius: 10px; }
+        textarea::-webkit-scrollbar-thumb:hover { background: #555; }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen p-4 sm:p-8 font-sans">
+    <script>
+        // Tailwind Configuration
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                },
+            },
+        };
+    </script>
+    <div class="max-w-6xl mx-auto">
+        <header class="text-center mb-8">
+            <h1 class="text-4xl font-extrabold text-indigo-700">Python 🐍 to UML Class Diagram</h1>
+            <p class="text-lg text-gray-600 mt-2">Paste your Python code to visualize its structure instantly.</p>
+        </header>
+
+        <main class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <!-- Code Input Panel -->
+            <div class="bg-white p-6 rounded-xl shadow-lg h-full flex flex-col">
+                <h2 class="text-2xl font-semibold text-gray-800 mb-4 border-b pb-2">1. Paste Python Code</h2>
+                <textarea id="pythonCode" rows="20" class="w-full p-4 border border-gray-300 rounded-lg focus:ring-indigo-500 focus:border-indigo-500 font-mono text-sm resize-none flex-grow" placeholder="# Paste your cnn_lstm_attn.py code here...">
+# Example code structure (from your input)
+
+# --- Custom Layer for Attention Sum ---
+from tensorflow.keras.layers import Layer, Input, LSTM, Conv1D, Attention
+from tensorflow.keras.models import Model
+import numpy as np
+
+class ContextVectorSum(Layer):
+    """Custom Keras layer to sum the attention context vector."""
+    def __init__(self, **kwargs):
+        super(ContextVectorSum, self).__init__(**kwargs)
+
+    def call(self, inputs):
+        # Implementation...
+        # Assume K is imported from tensorflow.keras import backend as K
+        return K.sum(inputs, axis=1)
+
+    def compute_output_shape(self, input_shape):
+        # Implementation...
+        return (input_shape[0], input_shape[2])
+
+    def get_config(self):
+        # Implementation...
+        return super(ContextVectorSum, self).get_config()
+
+def safe_parse_date(date_str):
+    """Safely parses a date string, returning None on failure."""
+    # Function implementation...
+    pass
+
+def load_and_preprocess_data(file_path):
+    """Loads a CSV file and prepares the data for model training."""
+    # Function implementation...
+    pass
+
+def build_cnn_lstm_model(input_shape, num_classes):
+    """Constructs the CNN-LSTM-Attention model."""
+    # Function implementation...
+    pass
+
+def train_cnn_lstm_model(model, data, labels):
+    """Compiles and trains the Keras model."""
+    # Function implementation...
+    pass
+                </textarea>
+                <button onclick="generateUML()" class="mt-4 w-full bg-indigo-600 text-white py-3 rounded-lg hover:bg-indigo-700 transition duration-200 font-bold shadow-md">
+                    Generate Diagram
+                </button>
+            </div>
+
+            <!-- UML Output Panel -->
+            <div class="bg-white p-6 rounded-xl shadow-lg h-full flex flex-col">
+                <h2 class="text-2xl font-semibold text-gray-800 mb-4 border-b pb-2">2. Generated Diagram (Class Diagram)</h2>
+                
+                <div id="diagramContainer" class="flex-grow flex items-center justify-center p-4 border border-dashed border-gray-300 rounded-lg bg-gray-50 min-h-[300px] overflow-auto">
+                    <p id="initialMessage" class="text-gray-500">Click 'Generate Diagram' to see the visualization.</p>
+                    <img id="umlImage" class="hidden max-w-full h-auto" alt="UML Class Diagram">
+                </div>
+
+                <div class="mt-6">
+                    <h3 class="text-xl font-medium text-gray-700 mb-3">PlantUML Source Code</h3>
+                    <textarea id="plantUMLCode" rows="6" readonly class="w-full p-3 border border-gray-300 rounded-lg bg-gray-100 font-mono text-xs resize-none"></textarea>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- JavaScript Logic -->
+    <script>
+        // PlantUML Server URL for rendering SVG diagrams
+        const PLANTUML_SERVER = 'https://www.plantuml.com/plantuml/svg/';
+
+        /**
+         * Encodes PlantUML text using the standard compression algorithm
+         * (zlib Deflate + Base64 + URL-safe characters).
+         * Requires the Zlib library loaded via CDN.
+         * @param {string} text The raw PlantUML code block.
+         * @returns {string} The encoded URL component.
+         */
+        function encodePlantUML(text) {
+            // Check if Zlib is available
+            if (typeof Zlib === 'undefined' || !Zlib.Deflate) {
+                console.error("Zlib library is not loaded. Cannot encode PlantUML.");
+                return "";
+            }
+
+            const deflater = new Zlib.Deflate(new TextEncoder().encode(text));
+            const compressed = deflater.compress();
+            
+            // Convert byte array to string and then Base64 encode using the PlantUML custom mapping
+            return btoa(String.fromCharCode.apply(null, compressed))
+                .replace(/\+/g, '-')
+                .replace(/\//g, '_');
+        }
+
+        /**
+         * Simple client-side parsing logic to extract Python classes and top-level functions.
+         * Uses simplified regex heuristics based on indentation.
+         * @param {string} code The raw Python code.
+         * @returns {{classes: Array<{name: string, base: string, methods: string[]}>, functions: Array<{name: string}>}}
+         */
+        function parsePythonCode(code) {
+            const classes = [];
+            const functions = [];
+            
+            // Regex for classes: captures class name and optional base class
+            const classRegex = /^\s*class\s+([A-Za-z_]\w*)\s*(?:\(([^)]+)\))?\s*:/gm;
+            const classMatches = [];
+            let match;
+            
+            // 1. Identify Classes (and their positions for method association)
+            while ((match = classRegex.exec(code)) !== null) {
+                classMatches.push({
+                    name: match[1],
+                    // Take only the first base class for simplicity
+                    base: match[2] ? match[2].trim().split(',')[0].trim() : null, 
+                    start: match.index,
+                    methods: []
+                });
+            }
+
+            // 2. Identify Methods and Top-Level Functions
+            const defRegex = /^\s*def\s+([A-Za-z_]\w*)\s*\(([^)]*)\)\s*:/gm;
+            let defMatch;
+            
+            while ((defMatch = defRegex.exec(code)) !== null) {
+                const defName = defMatch[1];
+                const defIndex = defMatch.index;
+                const lineStart = code.substring(0, defIndex).lastIndexOf('\n') + 1;
+                const indentMatch = code.substring(lineStart, defIndex).match(/^(\s*)/);
+                const indent = indentMatch ? indentMatch[1].length : 0;
+                
+                let assignedToClass = false;
+                
+                // Find the most recent class definition that this def is indented under
+                for (let i = classMatches.length - 1; i >= 0; i--) {
+                    const cls = classMatches[i];
+                    
+                    // Check if the 'def' starts after the class definition
+                    if (defIndex > cls.start) {
+                        // If it's indented (e.g., indent > 0) it's a method
+                        if (indent > 0) {
+                            cls.methods.push(defName);
+                            assignedToClass = true;
+                            break;
+                        }
+                    }
+                }
+                
+                // If it wasn't assigned to a class, and it's not indented, it's a top-level function
+                if (!assignedToClass && indent === 0) {
+                     // Filter out common method names if they appear at top level (e.g. if pasted without indentation)
+                     if (!['__init__', 'call', 'compute_output_shape', 'get_config'].includes(defName)) {
+                        functions.push({ name: defName });
+                     }
+                }
+            }
+
+            // Clean up the classes array for output (using map for final structure)
+            const resultClasses = classMatches.map(cls => ({
+                name: cls.name,
+                base: cls.base,
+                methods: cls.methods.filter((m, i, self) => self.indexOf(m) === i) // Deduplicate
+            }));
+
+            return { classes: resultClasses, functions };
+        }
+
+        /**
+         * Main function to generate the PlantUML diagram.
+         */
+        function generateUML() {
+            const code = document.getElementById('pythonCode').value;
+            const { classes, functions } = parsePythonCode(code);
+            const plantUMLCodeElem = document.getElementById('plantUMLCode');
+            const umlImageElem = document.getElementById('umlImage');
+            const initialMessageElem = document.getElementById('initialMessage');
+
+            // Set loading state
+            initialMessageElem.textContent = "Generating diagram...";
+            initialMessageElem.classList.remove('hidden');
+            umlImageElem.classList.add('hidden');
+
+            // Start PlantUML definition
+            let plantUML = "@startuml\n";
+            plantUML += "!define ABSTRACT_LAYER tensorflow.keras.layers.Layer\n";
+            plantUML += "skinparam classAttributeIconSize 0\n";
+            plantUML += "skinparam ClassFontName Monospace\n";
+            plantUML += "skinparam ClassFontStyle bold\n\n";
+
+            // Add External Dependency (assumed base class)
+            plantUML += "abstract class ABSTRACT_LAYER\n";
+
+            // Process Classes
+            if (classes.length > 0) {
+                classes.forEach(cls => {
+                    // Class definition
+                    plantUML += `class ${cls.name} {\n`;
+                    
+                    // Methods
+                    cls.methods.forEach(method => {
+                        // Check for common special/abstract methods
+                        if (['__init__', 'get_config'].includes(method)) {
+                             plantUML += `  + ${method}()\n`;
+                        } else if (['call', 'compute_output_shape'].includes(method)) {
+                             plantUML += `  # ${method}() (Abstract/Required)\n`;
+                        } else {
+                            plantUML += `  + ${method}()\n`;
+                        }
+                    });
+                    
+                    plantUML += "}\n";
+
+                    // Inheritance
+                    if (cls.base) {
+                        plantUML += `${cls.base} <|-- ${cls.name} : inherits\n`;
+                    }
+                });
+            }
+
+            // Add Functions as a Utility Module
+            if (functions.length > 0) {
+                plantUML += '\npackage "Module Utility Functions" as Utils #DDDDFF {\n';
+                functions.forEach(func => {
+                    plantUML += `  .. Static Methods ..\n`;
+                    plantUML += `  + ${func.name}()\n`;
+                });
+                plantUML += '}\n';
+            }
+            
+            // Add a hypothetical association between the utility functions and the model builder
+            const buildModelFunc = functions.find(f => f.name === 'build_cnn_lstm_model');
+            const customLayer = classes.find(c => c.name === 'ContextVectorSum');
+
+            if (buildModelFunc && customLayer) {
+                 plantUML += `Utils ..> ${customLayer.name} : uses/instantiates\n`;
+            }
+
+            plantUML += "\n@enduml";
+            
+            // 3. Update Text and Image
+            plantUMLCodeElem.value = plantUML;
+
+            if (classes.length > 0 || functions.length > 0) {
+                const encodedUML = encodePlantUML(plantUML);
+                if (!encodedUML) return; // Stop if Zlib failed to load
+
+                const imageUrl = PLANTUML_SERVER + encodedUML;
+                
+                umlImageElem.src = imageUrl;
+                umlImageElem.onload = () => {
+                    initialMessageElem.classList.add('hidden');
+                    umlImageElem.classList.remove('hidden');
+                };
+                umlImageElem.onerror = () => {
+                    initialMessageElem.textContent = "Error: Could not render the diagram. Check the generated PlantUML code.";
+                    initialMessageElem.classList.remove('hidden');
+                    umlImageElem.classList.add('hidden');
+                };
+            } else {
+                initialMessageElem.textContent = "No classes or functions found. Please check your Python code.";
+                initialMessageElem.classList.remove('hidden');
+                umlImageElem.classList.add('hidden');
+            }
+        }
+    </script>
+    <!-- Load zlib.js for PlantUML encoding (REQUIRED) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/zlib/1.0.5/zlib.min.js"></script>
+</body>
+</html>
